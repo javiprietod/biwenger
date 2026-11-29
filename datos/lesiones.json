@@ -1,31 +1,73 @@
 [
  {
-  "jugador": "Jalen Duren",
+  "jugador": "Duncan Robinson",
   "donde": [
    "Mercado"
   ],
   "equipo": "DET",
-  "url": "https://www.rotowire.com/basketball/player/jalen-duren-5703",
-  "estado": "Out",
-  "lesion": "Hamstring",
-  "vuelta": "Nov 30",
-  "titular": "Practicing in G League",
-  "fecha": "November 24, 2026",
-  "noticia": "Duren (hamstring) is being assigned to the Motor City Cruise on Wednesday for practice as he ramps up for a potential return, Eric Vincent of ClutchPoints.com reports."
+  "url": "https://www.rotowire.com/basketball/player/duncan-robinson-4470",
+  "estado": "Doubtful",
+  "lesion": "Quadriceps",
+  "vuelta": "Nov 29",
+  "titular": "Not playing Friday",
+  "fecha": "November 26, 2026",
+  "noticia": "Robinson (quadriceps) is out for Friday's game against the Bucks."
  },
  {
-  "jugador": "Kasparas Jakucionis",
+  "jugador": "Anthony Black",
   "donde": [
    "Mercado"
   ],
-  "equipo": "MIL",
-  "url": "https://www.rotowire.com/basketball/player/kasparas-jakucionis-6557",
+  "equipo": "ORL",
+  "url": "https://www.rotowire.com/basketball/player/anthony-black-5910",
   "estado": "Questionable",
+  "lesion": "Back",
+  "vuelta": "Nov 29",
+  "titular": "Iffy for Saturday",
+  "fecha": "November 27, 2026",
+  "noticia": "Black (back) is questionable for Saturday's game against the Wizards."
+ },
+ {
+  "jugador": "Zach Edey",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "MEM",
+  "url": "https://www.rotowire.com/basketball/player/zach-edey-6263",
+  "estado": "Doubtful",
   "lesion": "Ankle",
-  "vuelta": "Nov 28",
-  "titular": "Scoring surge continues off bench",
-  "fecha": "November 20, 2026",
-  "noticia": "Jakucionis logged 18 points (6-11 FG, 3-6 3Pt, 3-5 FT), three rebounds, two assists and one steal over 22 minutes during Thursday's 124-114 loss to the Trail Blazers."
+  "vuelta": "Nov 29",
+  "titular": "Available to play Friday",
+  "fecha": "November 27, 2026",
+  "noticia": "Edey (ankle) is available for Friday's game against the Timberwolves."
+ },
+ {
+  "jugador": "Noah Penda",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "ORL",
+  "url": "https://www.rotowire.com/basketball/player/noah-penda-6577",
+  "estado": "Out",
+  "lesion": "Hamstring",
+  "vuelta": "Nov 29",
+  "titular": "Suffers partial hamstring tear",
+  "fecha": "October 17, 2026",
+  "noticia": "Penda was diagnosed with a partially torn right hamstring Saturday, Jason Beede of the Orlando Sentinel reports."
+ },
+ {
+  "jugador": "Anthony Davis",
+  "donde": [
+   "Antony Jordan"
+  ],
+  "equipo": "WAS",
+  "url": "https://www.rotowire.com/basketball/player/anthony-davis-3297",
+  "estado": "Questionable",
+  "lesion": "Illness",
+  "vuelta": "Nov 30",
+  "titular": "Battling illness, iffy for Saturday",
+  "fecha": "November 28, 2026",
+  "noticia": "Davis (illness) is listed as questionable for Saturday's game against the Magic."
  },
  {
   "jugador": "Zach LaVine",
@@ -37,9 +79,9 @@
   "estado": "Questionable",
   "lesion": "Knee",
   "vuelta": "Nov 29",
-  "titular": "Downgraded to questionable",
+  "titular": "Ruled out Wednesday",
   "fecha": "November 25, 2026",
-  "noticia": "LaVine (knee) has been downgraded to questionable for Wednesday's game against Golden State."
+  "noticia": "LaVine (knee) is listed as out for Wednesday's game versus the Warriors."
  },
  {
   "jugador": "Norman Powell",
@@ -48,7 +90,7 @@
   ],
   "equipo": "CHI",
   "url": "https://www.rotowire.com/basketball/player/norman-powell-3726",
-  "estado": "Out",
+  "estado": "Questionable",
   "lesion": "Hamstring",
   "vuelta": "Dec 1",
   "titular": "To be re-evaluated later this week",
@@ -62,12 +104,41 @@
   ],
   "equipo": "OKC",
   "url": "https://www.rotowire.com/basketball/player/aday-mara-6932",
-  "estado": "Out",
+  "estado": "Questionable",
   "lesion": "Lower Leg",
   "vuelta": "Nov 30",
   "titular": "Ruled out for Wednesday",
   "fecha": "November 24, 2026",
   "noticia": "Mara (leg) is out for Wednesday's game versus the Timberwolves."
+ },
+ {
+  "jugador": "Dominick Barlow",
+  "donde": [
+   "Celtics",
+   "Impredictables"
+  ],
+  "equipo": "PHI",
+  "url": "https://www.rotowire.com/basketball/player/dominick-barlow-5670",
+  "estado": "Questionable",
+  "lesion": "Back",
+  "vuelta": "Dec 1",
+  "titular": "Makes impact in spot start",
+  "fecha": "November 28, 2026",
+  "noticia": "Barlow finished with 12 points (6-7 FG), eight rebounds, one assist, two blocks and two steals in 18 minutes during Friday's 111-87 victory over the Pacers."
+ },
+ {
+  "jugador": "Moussa Diabate",
+  "donde": [
+   "Celtics"
+  ],
+  "equipo": "CHA",
+  "url": "https://www.rotowire.com/basketball/player/moussa-diabate-5708",
+  "estado": "Questionable",
+  "lesion": "Illness",
+  "vuelta": "Nov 30",
+  "titular": "Now questionable Saturday",
+  "fecha": "November 28, 2026",
+  "noticia": "Diabate (illness) is questionable to play Saturday's game against the Nets."
  },
  {
   "jugador": "Maxime Raynaud",
@@ -125,26 +196,26 @@
   ],
   "equipo": "MEM",
   "url": "https://www.rotowire.com/basketball/player/isaiah-stewart-5137",
-  "estado": "Out",
+  "estado": "Questionable",
   "lesion": "Hip",
   "vuelta": "Nov 29",
-  "titular": "Dealing with hip soreness",
-  "fecha": "November 26, 2026",
-  "noticia": "Stewart is questionable for Friday's game against the Timberwolves due to right hip soreness."
+  "titular": "Not playing Friday",
+  "fecha": "November 27, 2026",
+  "noticia": "Stewart (hip) is out for Friday's game against the Timberwolves, Jon Krawczynski of The Athletic reports."
  },
  {
-  "jugador": "Jalen Smith",
+  "jugador": "Immanuel Quickley",
   "donde": [
-   "Shaquille O'Meal"
+   "Dolla"
   ],
-  "equipo": "CHI",
-  "url": "https://www.rotowire.com/basketball/player/jalen-smith-5169",
-  "estado": "Probable",
-  "lesion": "Illness",
-  "vuelta": "Nov 28",
-  "titular": "Ruled out Wednesday",
-  "fecha": "November 25, 2026",
-  "noticia": "Smith (illness) is listed as out for Wednesday's game against Charlotte."
+  "equipo": "TOR",
+  "url": "https://www.rotowire.com/basketball/player/immanuel-quickley-5201",
+  "estado": "Questionable",
+  "lesion": "Foot",
+  "vuelta": "Nov 29",
+  "titular": "Records triple-double Friday",
+  "fecha": "November 27, 2026",
+  "noticia": "Quickley logged 24 points (8-15 FG, 4-8 3Pt, 4-4 FT), 10 rebounds, 14 assists and one steal over 38 minutes during Friday's 124-100 win over Brooklyn."
  },
  {
   "jugador": "Jimmy Butler",
@@ -216,12 +287,12 @@
   ],
   "equipo": "BKN",
   "url": "https://www.rotowire.com/basketball/player/moritz-wagner-4389",
-  "estado": "Questionable",
+  "estado": "Out",
   "lesion": "Knee",
-  "vuelta": "Nov 28",
-  "titular": "Won't return Wednesday",
-  "fecha": "November 25, 2026",
-  "noticia": "Wagner (knee) will not return to Wednesday's game against the Bucks, C.J. Holmes of the New York Daily News reports."
+  "vuelta": "Nov 30",
+  "titular": "Won't play Friday",
+  "fecha": "November 26, 2026",
+  "noticia": "Wagner (knee) won't be available for Friday's game against Toronto."
  },
  {
   "jugador": "Bradley Beal",
@@ -258,11 +329,25 @@
   ],
   "equipo": "POR",
   "url": "https://www.rotowire.com/basketball/player/ja-morant-4761",
+  "estado": "Questionable",
+  "lesion": "Hamstring",
+  "vuelta": "Nov 29",
+  "titular": "Making good progress in recovery",
+  "fecha": "November 7, 2026",
+  "noticia": "Head coach Micah Nori said Morant met with a doctor in Los Angeles, who gave him a positive outlook on his recovery from the hamstring injury. While Nori declined to update Morant's timetable, he added Morant \"may not be out for as long as we thought,\" Trail Blazers Insider Sean Highkin reports."
+ },
+ {
+  "jugador": "Jalen Duren",
+  "donde": [
+   "Vamosnomejodas"
+  ],
+  "equipo": "DET",
+  "url": "https://www.rotowire.com/basketball/player/jalen-duren-5703",
   "estado": "Out",
   "lesion": "Hamstring",
-  "vuelta": "Dec 1",
-  "titular": "Out four weeks with hamstring strain",
-  "fecha": "October 30, 2026",
-  "noticia": "Morant has been diagnosed with a Grade 2 left hamstring strain and is expected to miss four weeks, Portland announced Friday."
+  "vuelta": "Nov 30",
+  "titular": "Practicing in G League",
+  "fecha": "November 24, 2026",
+  "noticia": "Duren (hamstring) is being assigned to the Motor City Cruise on Wednesday for practice as he ramps up for a potential return, Eric Vincent of ClutchPoints.com reports."
  }
 ]
