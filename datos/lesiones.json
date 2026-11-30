@@ -6,12 +6,10 @@
   ],
   "equipo": "HOU",
   "url": "https://www.rotowire.com/basketball/player/steven-adams-3445",
-  "estado": "Out",
-  "lesion": "Knee",
-  "vuelta": "Dec 1",
-  "titular": "Ruled out Saturday",
-  "fecha": "November 28, 2026",
-  "noticia": "Adams (knee) has been ruled out for Saturday's game against the 76ers."
+  "estado": "No aparece en el parte",
+  "titular": "Remaining out for Monday",
+  "fecha": "November 29, 2026",
+  "noticia": "Adams (knee) won't play in Monday's game against the Lakers."
  },
  {
   "jugador": "Duncan Robinson",
@@ -23,9 +21,9 @@
   "estado": "Questionable",
   "lesion": "Quadriceps",
   "vuelta": "Nov 30",
-  "titular": "Won't play Sunday",
-  "fecha": "November 29, 2026",
-  "noticia": "Robinson (quadriceps) has been ruled out for Sunday's game against the Magic."
+  "titular": "Assigned to G League",
+  "fecha": "November 30, 2026",
+  "noticia": "Robinson (quadriceps) was assigned to the G League's Motor City Cruise on Monday, Brett Siegel of ClutchPoints.com reports."
  },
  {
   "jugador": "Zach Edey",
@@ -107,9 +105,9 @@
   "estado": "Out",
   "lesion": "Knee",
   "vuelta": "Dec 2",
-  "titular": "Assigned to G League",
+  "titular": "Recalled to NBA",
   "fecha": "November 25, 2026",
-  "noticia": "Raynaud (knee) was assigned to the G League's Stockton Kings on Wednesday, James Ham of ESPN 1320 Sacramento reports."
+  "noticia": "Raynaud (knee) was recalled from the G League's Stockton Kings on Wednesday, Marc J. Spears of ESPN.com reports."
  },
  {
   "jugador": "Norman Powell",
@@ -121,9 +119,9 @@
   "estado": "Questionable",
   "lesion": "Hamstring",
   "vuelta": "Dec 1",
-  "titular": "To be re-evaluated later this week",
-  "fecha": "November 22, 2026",
-  "noticia": "Powell has been diagnosed with a mild right hamstring strain and will be re-evaluated later this week."
+  "titular": "Out vs. Indiana",
+  "fecha": "November 27, 2026",
+  "noticia": "Powell (hamstring) is out for Saturday's game against the Pacers."
  },
  {
   "jugador": "Aday Mara",
@@ -258,11 +256,11 @@
   ],
   "equipo": "DET",
   "url": "https://www.rotowire.com/basketball/player/jalen-duren-5703",
-  "estado": "Doubtful",
+  "estado": "Out",
   "lesion": "Hamstring",
-  "vuelta": "Nov 30",
-  "titular": "Recalled by Detroit",
-  "fecha": "November 29, 2026",
-  "noticia": "Detroit assigned Duren (hamstring) to the G League's Motor City Cruise and recalled him Saturday."
+  "vuelta": "Dec 2",
+  "titular": "Assigned to G League",
+  "fecha": "November 30, 2026",
+  "noticia": "Duren (hamstring) was assigned to the G League's Motor City Cruise on Monday."
  }
 ]
