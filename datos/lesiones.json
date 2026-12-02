@@ -1,57 +1,51 @@
 [
  {
-  "jugador": "Steven Adams",
+  "jugador": "Trey Murphy",
+  "donde": [
+   "Mi equipo"
+  ],
+  "equipo": "NOP",
+  "url": "https://www.rotowire.com/basketball/player/trey-murphy-5401",
+  "estado": "No aparece en el parte",
+  "titular": "Won't play Monday",
+  "fecha": "November 30, 2026",
+  "noticia": "Murphy (knees) has been ruled out for Monday's game against the Kings."
+ },
+ {
+  "jugador": "Leonard Miller",
+  "donde": [
+   "Mi equipo"
+  ],
+  "equipo": "CHI",
+  "url": "https://www.rotowire.com/basketball/player/leonard-miller-5804",
+  "estado": "No aparece en el parte",
+  "titular": "Iffy for Tuesday",
+  "fecha": "November 30, 2026",
+  "noticia": "Miller (hamstring) is listed as questionable for Tuesday's game against New York."
+ },
+ {
+  "jugador": "Gui Santos",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "GSW",
+  "url": "https://www.rotowire.com/basketball/player/gui-santos-5738",
+  "estado": "No aparece en el parte",
+  "titular": "Available Sunday",
+  "fecha": "November 29, 2026",
+  "noticia": "Santos (knee) is available for Sunday's game against the Clippers."
+ },
+ {
+  "jugador": "Isaiah Crawford",
   "donde": [
    "Mercado"
   ],
   "equipo": "HOU",
-  "url": "https://www.rotowire.com/basketball/player/steven-adams-3445",
+  "url": "https://www.rotowire.com/basketball/player/isaiah-crawford-6313",
   "estado": "No aparece en el parte",
-  "titular": "Remaining out for Monday",
-  "fecha": "November 29, 2026",
-  "noticia": "Adams (knee) won't play in Monday's game against the Lakers."
- },
- {
-  "jugador": "Duncan Robinson",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "DET",
-  "url": "https://www.rotowire.com/basketball/player/duncan-robinson-4470",
-  "estado": "Questionable",
-  "lesion": "Quadriceps",
-  "vuelta": "Nov 30",
-  "titular": "Assigned to G League",
+  "titular": "Ruled out with knee injury",
   "fecha": "November 30, 2026",
-  "noticia": "Robinson (quadriceps) was assigned to the G League's Motor City Cruise on Monday, Brett Siegel of ClutchPoints.com reports."
- },
- {
-  "jugador": "Zach Edey",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "MEM",
-  "url": "https://www.rotowire.com/basketball/player/zach-edey-6263",
-  "estado": "Questionable",
-  "lesion": "Ankle",
-  "vuelta": "Dec 1",
-  "titular": "Doubtful to play Sunday",
-  "fecha": "November 28, 2026",
-  "noticia": "Edey is doubtful for Sunday's game against the Lakers due to left ankle soreness."
- },
- {
-  "jugador": "Noah Penda",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "ORL",
-  "url": "https://www.rotowire.com/basketball/player/noah-penda-6577",
-  "estado": "Out",
-  "lesion": "Hamstring",
-  "vuelta": "Dec 6",
-  "titular": "Remains without timetable",
-  "fecha": "November 14, 2026",
-  "noticia": "Penda (hamstring) is making progress but remains without a timetable to return to game action, Jason Beede of the Orlando Sentinel reports."
+  "noticia": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension."
  },
  {
   "jugador": "Zach LaVine",
@@ -60,40 +54,22 @@
   ],
   "equipo": "SAC",
   "url": "https://www.rotowire.com/basketball/player/zach-lavine-3597",
-  "estado": "Questionable",
-  "lesion": "Knee",
-  "vuelta": "Nov 30",
-  "titular": "Questionable to play Sunday",
-  "fecha": "November 28, 2026",
-  "noticia": "LaVine (knee) is questionable for Sunday's game against the Timberwolves."
+  "estado": "No aparece en el parte",
+  "titular": "Ruled out Monday",
+  "fecha": "November 30, 2026",
+  "noticia": "LaVine (knee) has been ruled out for Monday's game against the Pelicans."
  },
  {
-  "jugador": "Zion Williamson",
+  "jugador": "Paul Reed",
   "donde": [
-   "Celtics"
+   "Antony Jordan"
   ],
-  "equipo": "NOP",
-  "url": "https://www.rotowire.com/basketball/player/zion-williamson-4777",
-  "estado": "Questionable",
-  "lesion": "Thigh",
-  "vuelta": "Nov 30",
-  "titular": "Downgraded to questionable",
-  "fecha": "November 29, 2026",
-  "noticia": "Williamson has been downgraded to questionable for Sunday's game against the Trail Blazers due to left thigh contusion injury management."
- },
- {
-  "jugador": "Dominick Barlow",
-  "donde": [
-   "Celtics"
-  ],
-  "equipo": "PHI",
-  "url": "https://www.rotowire.com/basketball/player/dominick-barlow-5670",
-  "estado": "Questionable",
-  "lesion": "Back",
-  "vuelta": "Dec 1",
-  "titular": "Makes impact in spot start",
-  "fecha": "November 28, 2026",
-  "noticia": "Barlow finished with 12 points (6-7 FG), eight rebounds, one assist, two blocks and two steals in 18 minutes during Friday's 111-87 victory over the Pacers."
+  "equipo": "DET",
+  "url": "https://www.rotowire.com/basketball/player/paul-reed-5124",
+  "estado": "No aparece en el parte",
+  "titular": "Won't play Monday",
+  "fecha": "November 30, 2026",
+  "noticia": "Reed (wrist) has been ruled out for Monday's game against the Nuggets."
  },
  {
   "jugador": "Maxime Raynaud",
@@ -102,12 +78,10 @@
   ],
   "equipo": "SAC",
   "url": "https://www.rotowire.com/basketball/player/maxime-raynaud-6552",
-  "estado": "Out",
-  "lesion": "Knee",
-  "vuelta": "Dec 2",
+  "estado": "No aparece en el parte",
   "titular": "Recalled to NBA",
-  "fecha": "November 25, 2026",
-  "noticia": "Raynaud (knee) was recalled from the G League's Stockton Kings on Wednesday, Marc J. Spears of ESPN.com reports."
+  "fecha": "November 30, 2026",
+  "noticia": "Raynaud (knee) was recalled from the G League's Stockton Kings on Monday, James Ham of ESPN 1320 Sacramento reports."
  },
  {
   "jugador": "Norman Powell",
@@ -116,12 +90,10 @@
   ],
   "equipo": "CHI",
   "url": "https://www.rotowire.com/basketball/player/norman-powell-3726",
-  "estado": "Questionable",
-  "lesion": "Hamstring",
-  "vuelta": "Dec 1",
-  "titular": "Out vs. Indiana",
-  "fecha": "November 27, 2026",
-  "noticia": "Powell (hamstring) is out for Saturday's game against the Pacers."
+  "estado": "No aparece en el parte",
+  "titular": "Doesn't practice Monday",
+  "fecha": "November 30, 2026",
+  "noticia": "Powell (hamstring) is \"getting better\" but did not participate in Monday's practice, K.C. Johnson of Chicago Sports Network reports."
  },
  {
   "jugador": "Aday Mara",
@@ -130,12 +102,10 @@
   ],
   "equipo": "OKC",
   "url": "https://www.rotowire.com/basketball/player/aday-mara-6932",
-  "estado": "Out",
-  "lesion": "Lower Leg",
-  "vuelta": "Dec 2",
-  "titular": "Another absence coming",
-  "fecha": "November 27, 2026",
-  "noticia": "Mara (leg) is out for Saturday's game versus the Bucks, per Clemente Almanza of USA Today."
+  "estado": "No aparece en el parte",
+  "titular": "Won't play Monday",
+  "fecha": "November 29, 2026",
+  "noticia": "Mara (shin) has been ruled out for Monday's game against the Nets."
  },
  {
   "jugador": "Lauri Markkanen",
@@ -144,12 +114,34 @@
   ],
   "equipo": "UTA",
   "url": "https://www.rotowire.com/basketball/player/lauri-markkanen-4119",
-  "estado": "Out",
-  "lesion": "Hand",
-  "vuelta": "Jan 4, 2027",
+  "estado": "No aparece en el parte",
   "titular": "Ruled out with wrist sprain",
   "fecha": "November 10, 2026",
   "noticia": "Markkanen is out for Tuesday's game versus the Heat with a right wrist sprain."
+ },
+ {
+  "jugador": "Herbert Jones",
+  "donde": [
+   "Galo State Warriors"
+  ],
+  "equipo": "NOP",
+  "url": "https://www.rotowire.com/basketball/player/herbert-jones-5414",
+  "estado": "No aparece en el parte",
+  "titular": "Won't play Monday",
+  "fecha": "November 30, 2026",
+  "noticia": "Jones (knee) has been ruled out for Monday's game against the Kings."
+ },
+ {
+  "jugador": "Jamal Murray",
+  "donde": [
+   "Galo State Warriors"
+  ],
+  "equipo": "DEN",
+  "url": "https://www.rotowire.com/basketball/player/jamal-murray-3882",
+  "estado": "No aparece en el parte",
+  "titular": "Won't play Monday",
+  "fecha": "November 30, 2026",
+  "noticia": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports."
  },
  {
   "jugador": "Caleb Martin",
@@ -158,12 +150,46 @@
   ],
   "equipo": "DAL",
   "url": "https://www.rotowire.com/basketball/player/caleb-martin-4931",
-  "estado": "Doubtful",
-  "lesion": "Ankle",
-  "vuelta": "Nov 30",
-  "titular": "Day-to-day with ankle injury",
-  "fecha": "November 29, 2026",
-  "noticia": "Head coach Dusty May said Martin (ankle) is day-to-day, leaving his status for Monday's game against the Celtics up in the air, Brad Townsend of The Dallas Morning News of The Dallas Morning News reports."
+  "estado": "No aparece en el parte",
+  "titular": "Officially out Monday",
+  "fecha": "November 30, 2026",
+  "noticia": "Martin (ankle) won't play Monday against the Celtics."
+ },
+ {
+  "jugador": "Dylan Harper",
+  "donde": [
+   "Galo State Warriors"
+  ],
+  "equipo": "SAS",
+  "url": "https://www.rotowire.com/basketball/player/dylan-harper-6549",
+  "estado": "No aparece en el parte",
+  "titular": "Ruled out for Monday's contest",
+  "fecha": "November 30, 2026",
+  "noticia": "Harper has been ruled out for Monday's game against Milwaukee due to left hip external rotator management."
+ },
+ {
+  "jugador": "Christian Braun",
+  "donde": [
+   "Dolla"
+  ],
+  "equipo": "DEN",
+  "url": "https://www.rotowire.com/basketball/player/christian-braun-5710",
+  "estado": "No aparece en el parte",
+  "titular": "Not playing Monday",
+  "fecha": "November 30, 2026",
+  "noticia": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports."
+ },
+ {
+  "jugador": "Allen Graves",
+  "donde": [
+   "Dolla"
+  ],
+  "equipo": "TOR",
+  "url": "https://www.rotowire.com/basketball/player/allen-graves-6975",
+  "estado": "No aparece en el parte",
+  "titular": "Upgraded to probable",
+  "fecha": "December 1, 2026",
+  "noticia": "Graves (hip) is listed as probable for Tuesday's game against the Rockets."
  },
  {
   "jugador": "Jimmy Butler",
@@ -172,9 +198,7 @@
   ],
   "equipo": "GSW",
   "url": "https://www.rotowire.com/basketball/player/jimmy-butler-3231",
-  "estado": "Out",
-  "lesion": "Knee",
-  "vuelta": "Jan 2, 2027",
+  "estado": "No aparece en el parte",
   "titular": "Still months away from returning",
   "fecha": "October 2, 2026",
   "noticia": "The Warriors hope to have Butler (knee) back early in 2027, per Keith Watkins of Yahoo Sports."
@@ -186,9 +210,7 @@
   ],
   "equipo": "MIN",
   "url": "https://www.rotowire.com/basketball/player/jaylen-clark-5972",
-  "estado": "Out",
-  "lesion": "Hamstring",
-  "vuelta": "Dec 10",
+  "estado": "No aparece en el parte",
   "titular": "To be re-evaluated in two weeks",
   "fecha": "November 15, 2026",
   "noticia": "Clark (hamstring) has been ruled out for at least two weeks."
@@ -200,9 +222,7 @@
   ],
   "equipo": "PHI",
   "url": "https://www.rotowire.com/basketball/player/ariel-hukporti-5778",
-  "estado": "OFS",
-  "lesion": "Achilles",
-  "vuelta": "Oct 1, 2027",
+  "estado": "No aparece en el parte",
   "titular": "Fails to return Monday",
   "fecha": "October 5, 2026",
   "noticia": "Hukporti didn't return to Monday's preseason game against the Knicks due to an Achilles injury and will undergo an MRI on Tuesday, Adam Aaronson of PhillyVoice.com reports. He didn't score (0-1 FG, 0-1 3Pt) and recorded one assist in five minutes before exiting."
@@ -214,12 +234,10 @@
   ],
   "equipo": "BKN",
   "url": "https://www.rotowire.com/basketball/player/moritz-wagner-4389",
-  "estado": "Out",
-  "lesion": "Knee",
-  "vuelta": "Dec 2",
-  "titular": "Remaining out Saturday",
-  "fecha": "November 28, 2026",
-  "noticia": "Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports."
+  "estado": "No aparece en el parte",
+  "titular": "Out for Monday",
+  "fecha": "November 29, 2026",
+  "noticia": "Wagner (knee) has been ruled out for Monday's game against the Thunder."
  },
  {
   "jugador": "Bradley Beal",
@@ -228,9 +246,7 @@
   ],
   "equipo": "LAC",
   "url": "https://www.rotowire.com/basketball/player/bradley-beal-3303",
-  "estado": "Out",
-  "lesion": "Knee",
-  "vuelta": "Dec 6",
+  "estado": "No aparece en el parte",
   "titular": "Sits out 5-on-5 work",
   "fecha": "October 7, 2026",
   "noticia": "Beal (knee) isn't participating in five-on-five work but is doing individual player development work, Tomer Azarly of ClutchPoints.com reports. Azarly adds that the Clippers said Wednesday that Beal is continuing to have inflammation managed."
@@ -242,9 +258,7 @@
   ],
   "equipo": "ATL",
   "url": "https://www.rotowire.com/basketball/player/cj-mccollum-3437",
-  "estado": "Out",
-  "lesion": "Calf",
-  "vuelta": "Dec 19",
+  "estado": "No aparece en el parte",
   "titular": "Hits for 20 in return to starting five",
   "fecha": "November 16, 2026",
   "noticia": "McCollum closed Sunday's 113-106 victory over the Bucks with 20 points (5-10 FG, 1-3 3Pt, 9-9 FT), four rebounds, two assists and four steals across 30 minutes."
@@ -256,11 +270,9 @@
   ],
   "equipo": "DET",
   "url": "https://www.rotowire.com/basketball/player/jalen-duren-5703",
-  "estado": "Out",
-  "lesion": "Hamstring",
-  "vuelta": "Dec 2",
-  "titular": "Assigned to G League",
+  "estado": "No aparece en el parte",
+  "titular": "Remaining sidelined against Denver",
   "fecha": "November 30, 2026",
-  "noticia": "Duren (hamstring) was assigned to the G League's Motor City Cruise on Monday."
+  "noticia": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets."
  }
 ]
