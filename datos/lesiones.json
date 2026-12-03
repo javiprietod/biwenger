@@ -43,6 +43,18 @@
   "noticia": "Schroder has been diagnosed with a left hamstring strain and will be re-evaluated in two weeks, Michael Scotto of HoopsHype.com reports."
  },
  {
+  "jugador": "Donte DiVincenzo",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "MIN",
+  "url": "https://www.rotowire.com/basketball/player/donte-divincenzo-4439",
+  "estado": "No aparece en el parte",
+  "titular": "Targeting late-season return",
+  "fecha": "October 5, 2026",
+  "noticia": "DiVincenzo (Achilles) remains confident that he'll return during the 2026-27 season, Jon Krawczynski of The Athletic reports."
+ },
+ {
   "jugador": "Jaylin Williams",
   "donde": [
    "Mercado"
@@ -55,18 +67,6 @@
   "noticia": "Williams (back) has been ruled out for Monday's game against the Nets."
  },
  {
-  "jugador": "Isaiah Crawford",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "HOU",
-  "url": "https://www.rotowire.com/basketball/player/isaiah-crawford-6313",
-  "estado": "No aparece en el parte",
-  "titular": "Ruled out with knee injury",
-  "fecha": "November 30, 2026",
-  "noticia": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension."
- },
- {
   "jugador": "Thomas Sorber",
   "donde": [
    "Mercado"
@@ -77,6 +77,30 @@
   "titular": "Remains without timetable",
   "fecha": "November 12, 2026",
   "noticia": "Sorber (knee) has been ruled out for Friday's game against the Clippers."
+ },
+ {
+  "jugador": "Caleb Wilson",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "CHI",
+  "url": "https://www.rotowire.com/basketball/player/caleb-wilson-6926",
+  "estado": "No aparece en el parte",
+  "titular": "Won't return Wednesday",
+  "fecha": "November 11, 2026",
+  "noticia": "Wilson won't return to Wednesday's game against the Spurs due to a right hand injury. He'll finish with 15 points (5-7 FG, 2-2 3Pt, 3-3 FT), five rebounds and one steal in 15 minutes."
+ },
+ {
+  "jugador": "Tobi Lawal",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "DAL",
+  "url": "https://www.rotowire.com/basketball/player/tobi-lawal-6981",
+  "estado": "No aparece en el parte",
+  "titular": "Won't play Monday",
+  "fecha": "November 29, 2026",
+  "noticia": "Lawal (groin) has been ruled out for Monday's game against the Celtics."
  },
  {
   "jugador": "Zach LaVine",
@@ -125,18 +149,6 @@
   "titular": "Ruled out with wrist sprain",
   "fecha": "November 10, 2026",
   "noticia": "Markkanen is out for Tuesday's game versus the Heat with a right wrist sprain."
- },
- {
-  "jugador": "Herbert Jones",
-  "donde": [
-   "Galo State Warriors"
-  ],
-  "equipo": "NOP",
-  "url": "https://www.rotowire.com/basketball/player/herbert-jones-5414",
-  "estado": "No aparece en el parte",
-  "titular": "Questionable for Wednesday",
-  "fecha": "December 1, 2026",
-  "noticia": "Jones (knee) is questionable for Wednesday's game against the Lakers."
  },
  {
   "jugador": "Brandon Ingram",
