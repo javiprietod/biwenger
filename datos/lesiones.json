@@ -1,15 +1,15 @@
 [
  {
-  "jugador": "Trey Murphy",
+  "jugador": "Rui Hachimura",
   "donde": [
    "Mi equipo"
   ],
-  "equipo": "NOP",
-  "url": "https://www.rotowire.com/basketball/player/trey-murphy-5401",
+  "equipo": "LAC",
+  "url": "https://www.rotowire.com/basketball/player/rui-hachimura-4778",
   "estado": "No aparece en el parte",
-  "titular": "Won't play Monday",
-  "fecha": "November 30, 2026",
-  "noticia": "Murphy (knees) has been ruled out for Monday's game against the Kings."
+  "titular": "Listed as questionable",
+  "fecha": "December 2, 2026",
+  "noticia": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports."
  },
  {
   "jugador": "Leonard Miller",
@@ -19,9 +19,40 @@
   "equipo": "CHI",
   "url": "https://www.rotowire.com/basketball/player/leonard-miller-5804",
   "estado": "No aparece en el parte",
-  "titular": "Iffy for Tuesday",
-  "fecha": "November 30, 2026",
-  "noticia": "Miller (hamstring) is listed as questionable for Tuesday's game against New York."
+  "titular": "Ruled out Tuesday",
+  "fecha": "December 1, 2026",
+  "noticia": "Miller (hamstring) is out for Tuesday's game against the Knicks."
+ },
+ {
+  "jugador": "Robert Williams III",
+  "donde": [
+   "Mercado"
+  ],
+  "error": "no encontrado en RotoWire"
+ },
+ {
+  "jugador": "Dennis Schroder",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "CHA",
+  "url": "https://www.rotowire.com/basketball/player/dennis-schroder-3444",
+  "estado": "No aparece en el parte",
+  "titular": "Diagnosed with hamstring strain",
+  "fecha": "November 8, 2026",
+  "noticia": "Schroder has been diagnosed with a left hamstring strain and will be re-evaluated in two weeks, Michael Scotto of HoopsHype.com reports."
+ },
+ {
+  "jugador": "Jaylin Williams",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "OKC",
+  "url": "https://www.rotowire.com/basketball/player/jaylin-williams-5690",
+  "estado": "No aparece en el parte",
+  "titular": "Missing fifth straight game Monday",
+  "fecha": "November 29, 2026",
+  "noticia": "Williams (back) has been ruled out for Monday's game against the Nets."
  },
  {
   "jugador": "Isaiah Crawford",
@@ -36,6 +67,18 @@
   "noticia": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension."
  },
  {
+  "jugador": "Thomas Sorber",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "OKC",
+  "url": "https://www.rotowire.com/basketball/player/thomas-sorber-6544",
+  "estado": "No aparece en el parte",
+  "titular": "Remains without timetable",
+  "fecha": "November 12, 2026",
+  "noticia": "Sorber (knee) has been ruled out for Friday's game against the Clippers."
+ },
+ {
   "jugador": "Zach LaVine",
   "donde": [
    "Antony Jordan"
@@ -43,33 +86,21 @@
   "equipo": "SAC",
   "url": "https://www.rotowire.com/basketball/player/zach-lavine-3597",
   "estado": "No aparece en el parte",
-  "titular": "Ruled out Monday",
-  "fecha": "November 30, 2026",
-  "noticia": "LaVine (knee) has been ruled out for Monday's game against the Pelicans."
+  "titular": "Sidelined again Wednesday",
+  "fecha": "December 1, 2026",
+  "noticia": "LaVine (knee) is listed as out for Wednesday's game versus Phoenix."
  },
  {
-  "jugador": "Paul Reed",
-  "donde": [
-   "Antony Jordan"
-  ],
-  "equipo": "DET",
-  "url": "https://www.rotowire.com/basketball/player/paul-reed-5124",
-  "estado": "No aparece en el parte",
-  "titular": "Won't play Monday",
-  "fecha": "November 30, 2026",
-  "noticia": "Reed (wrist) has been ruled out for Monday's game against the Nuggets."
- },
- {
-  "jugador": "Maxime Raynaud",
+  "jugador": "Dominick Barlow",
   "donde": [
    "Celtics"
   ],
-  "equipo": "SAC",
-  "url": "https://www.rotowire.com/basketball/player/maxime-raynaud-6552",
+  "equipo": "PHI",
+  "url": "https://www.rotowire.com/basketball/player/dominick-barlow-5670",
   "estado": "No aparece en el parte",
-  "titular": "Recalled to NBA",
-  "fecha": "November 30, 2026",
-  "noticia": "Raynaud (knee) was recalled from the G League's Stockton Kings on Monday, James Ham of ESPN 1320 Sacramento reports."
+  "titular": "Flirts with double-double Tuesday",
+  "fecha": "December 2, 2026",
+  "noticia": "Barlow recorded 16 points (8-12 FG), nine rebounds, one assist, one block and two steals across 30 minutes during Tuesday's 103-97 win over the Grizzlies."
  },
  {
   "jugador": "Norman Powell",
@@ -79,21 +110,9 @@
   "equipo": "CHI",
   "url": "https://www.rotowire.com/basketball/player/norman-powell-3726",
   "estado": "No aparece en el parte",
-  "titular": "Doesn't practice Monday",
+  "titular": "Ruled out for Tuesday",
   "fecha": "November 30, 2026",
-  "noticia": "Powell (hamstring) is \"getting better\" but did not participate in Monday's practice, K.C. Johnson of Chicago Sports Network reports."
- },
- {
-  "jugador": "Aday Mara",
-  "donde": [
-   "Rueda"
-  ],
-  "equipo": "OKC",
-  "url": "https://www.rotowire.com/basketball/player/aday-mara-6932",
-  "estado": "No aparece en el parte",
-  "titular": "Won't play Monday",
-  "fecha": "November 29, 2026",
-  "noticia": "Mara (shin) has been ruled out for Monday's game against the Nets."
+  "noticia": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks."
  },
  {
   "jugador": "Lauri Markkanen",
@@ -115,21 +134,21 @@
   "equipo": "NOP",
   "url": "https://www.rotowire.com/basketball/player/herbert-jones-5414",
   "estado": "No aparece en el parte",
-  "titular": "Won't play Monday",
-  "fecha": "November 30, 2026",
-  "noticia": "Jones (knee) has been ruled out for Monday's game against the Kings."
+  "titular": "Questionable for Wednesday",
+  "fecha": "December 1, 2026",
+  "noticia": "Jones (knee) is questionable for Wednesday's game against the Lakers."
  },
  {
-  "jugador": "Jamal Murray",
+  "jugador": "Brandon Ingram",
   "donde": [
    "Galo State Warriors"
   ],
-  "equipo": "DEN",
-  "url": "https://www.rotowire.com/basketball/player/jamal-murray-3882",
+  "equipo": "LAC",
+  "url": "https://www.rotowire.com/basketball/player/brandon-ingram-3861",
   "estado": "No aparece en el parte",
-  "titular": "Won't play Monday",
-  "fecha": "November 30, 2026",
-  "noticia": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports."
+  "titular": "Nets 18 points with full line in win",
+  "fecha": "December 1, 2026",
+  "noticia": "Ingram logged 18 points (6-16 FG, 4-6 3Pt, 2-3 FT), six rebounds, nine assists, two blocks and four steals over 34 minutes during Tuesday's 104-94 win over the Suns."
  },
  {
   "jugador": "Caleb Martin",
@@ -139,33 +158,33 @@
   "equipo": "DAL",
   "url": "https://www.rotowire.com/basketball/player/caleb-martin-4931",
   "estado": "No aparece en el parte",
-  "titular": "Officially out Monday",
-  "fecha": "November 30, 2026",
-  "noticia": "Martin (ankle) won't play Monday against the Celtics."
+  "titular": "Doubtful for Wednesday",
+  "fecha": "December 1, 2026",
+  "noticia": "Martin (ankle) is doubtful for Wednesday's game against the Magic."
  },
  {
-  "jugador": "Dylan Harper",
+  "jugador": "Stephon Castle",
   "donde": [
    "Galo State Warriors"
   ],
   "equipo": "SAS",
-  "url": "https://www.rotowire.com/basketball/player/dylan-harper-6549",
+  "url": "https://www.rotowire.com/basketball/player/stephon-castle-6250",
   "estado": "No aparece en el parte",
-  "titular": "Ruled out for Monday's contest",
+  "titular": "Flirts with triple-double",
   "fecha": "November 30, 2026",
-  "noticia": "Harper has been ruled out for Monday's game against Milwaukee due to left hip external rotator management."
+  "noticia": "Castle tallied 27 points (10-22 FG, 5-13 3Pt, 2-3 FT), 11 rebounds, eight assists, one steal and two blocks in 36 minutes during Monday's 132-125 loss to Milwaukee."
  },
  {
-  "jugador": "Christian Braun",
+  "jugador": "Immanuel Quickley",
   "donde": [
    "Dolla"
   ],
-  "equipo": "DEN",
-  "url": "https://www.rotowire.com/basketball/player/christian-braun-5710",
+  "equipo": "TOR",
+  "url": "https://www.rotowire.com/basketball/player/immanuel-quickley-5201",
   "estado": "No aparece en el parte",
-  "titular": "Not playing Monday",
-  "fecha": "November 30, 2026",
-  "noticia": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports."
+  "titular": "Flirts with double-double in loss",
+  "fecha": "December 2, 2026",
+  "noticia": "Quickley logged 15 points (6-14 FG, 3-6 3Pt), three rebounds, nine assists and one steal over 33 minutes during Tuesday's 119-114 loss to the Rockets."
  },
  {
   "jugador": "Jimmy Butler",
@@ -178,6 +197,18 @@
   "titular": "Still months away from returning",
   "fecha": "October 2, 2026",
   "noticia": "The Warriors hope to have Butler (knee) back early in 2027, per Keith Watkins of Yahoo Sports."
+ },
+ {
+  "jugador": "Karl-Anthony Towns",
+  "donde": [
+   "PENISLOVER"
+  ],
+  "equipo": "NYK",
+  "url": "https://www.rotowire.com/basketball/player/karl-anthony-towns-3741",
+  "estado": "No aparece en el parte",
+  "titular": "Double-doubles with seven dimes",
+  "fecha": "December 1, 2026",
+  "noticia": "Towns racked up 23 points (10-15 FG, 2-5 3Pt, 1-1 FT), 13 rebounds, seven assists and one block over 32 minutes in Tuesday's 123-117 loss to the Bulls."
  },
  {
   "jugador": "Jaylen Clark",
@@ -247,8 +278,20 @@
   "equipo": "DET",
   "url": "https://www.rotowire.com/basketball/player/jalen-duren-5703",
   "estado": "No aparece en el parte",
-  "titular": "Remaining sidelined against Denver",
-  "fecha": "November 30, 2026",
-  "noticia": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets."
+  "titular": "Not ready to return",
+  "fecha": "December 1, 2026",
+  "noticia": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies."
+ },
+ {
+  "jugador": "Ajay Mitchell",
+  "donde": [
+   "Vamosnomejodas"
+  ],
+  "equipo": "OKC",
+  "url": "https://www.rotowire.com/basketball/player/ajay-mitchell-6289",
+  "estado": "No aparece en el parte",
+  "titular": "Delivers strong all-around performance",
+  "fecha": "December 1, 2026",
+  "noticia": "Mitchell logged 16 points (7-14 FG, 1-4 3Pt, 1-1 FT), six rebounds, seven assists, one block and one steal in 35 minutes during Monday's 109-101 win over the Nets."
  }
 ]
