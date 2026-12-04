@@ -12,37 +12,6 @@
   "noticia": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports."
  },
  {
-  "jugador": "Leonard Miller",
-  "donde": [
-   "Mi equipo"
-  ],
-  "equipo": "CHI",
-  "url": "https://www.rotowire.com/basketball/player/leonard-miller-5804",
-  "estado": "No aparece en el parte",
-  "titular": "Ruled out Tuesday",
-  "fecha": "December 1, 2026",
-  "noticia": "Miller (hamstring) is out for Tuesday's game against the Knicks."
- },
- {
-  "jugador": "Robert Williams III",
-  "donde": [
-   "Mercado"
-  ],
-  "error": "no encontrado en RotoWire"
- },
- {
-  "jugador": "Dennis Schroder",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "CHA",
-  "url": "https://www.rotowire.com/basketball/player/dennis-schroder-3444",
-  "estado": "No aparece en el parte",
-  "titular": "Diagnosed with hamstring strain",
-  "fecha": "November 8, 2026",
-  "noticia": "Schroder has been diagnosed with a left hamstring strain and will be re-evaluated in two weeks, Michael Scotto of HoopsHype.com reports."
- },
- {
   "jugador": "Donte DiVincenzo",
   "donde": [
    "Mercado"
@@ -55,28 +24,64 @@
   "noticia": "DiVincenzo (Achilles) remains confident that he'll return during the 2026-27 season, Jon Krawczynski of The Athletic reports."
  },
  {
-  "jugador": "Jaylin Williams",
+  "jugador": "Ben Simmons",
   "donde": [
    "Mercado"
   ],
-  "equipo": "OKC",
-  "url": "https://www.rotowire.com/basketball/player/jaylin-williams-5690",
+  "equipo": "SAC",
+  "url": "https://www.rotowire.com/basketball/player/ben-simmons-3849",
   "estado": "No aparece en el parte",
-  "titular": "Missing fifth straight game Monday",
-  "fecha": "November 29, 2026",
-  "noticia": "Williams (back) has been ruled out for Monday's game against the Nets."
+  "titular": "Suffers torn Achilles",
+  "fecha": "October 18, 2026",
+  "noticia": "Simmons suffered a season-ending right Achilles tear during practice Sunday, Shams Charania of ESPN reports."
  },
  {
-  "jugador": "Thomas Sorber",
+  "jugador": "Jonathan Isaac",
   "donde": [
    "Mercado"
   ],
-  "equipo": "OKC",
-  "url": "https://www.rotowire.com/basketball/player/thomas-sorber-6544",
+  "equipo": "ORL",
+  "url": "https://www.rotowire.com/basketball/player/jonathan-isaac-4103",
   "estado": "No aparece en el parte",
-  "titular": "Remains without timetable",
-  "fecha": "November 12, 2026",
-  "noticia": "Sorber (knee) has been ruled out for Friday's game against the Clippers."
+  "titular": "Remains out",
+  "fecha": "November 21, 2026",
+  "noticia": "Isaac (knee) is out for Sunday's game against the Wizards."
+ },
+ {
+  "jugador": "Anthony Edwards",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "MIN",
+  "url": "https://www.rotowire.com/basketball/player/anthony-edwards-5110",
+  "estado": "No aparece en el parte",
+  "titular": "Set to undergo knee surgery",
+  "fecha": "October 27, 2026",
+  "noticia": "Edwards will undergo arthroscopic right knee surgery and is expected to miss up to two months, Shams Charania of ESPN reports."
+ },
+ {
+  "jugador": "Bennedict Mathurin",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "NOP",
+  "url": "https://www.rotowire.com/basketball/player/bennedict-mathurin-5698",
+  "estado": "No aparece en el parte",
+  "titular": "Iffy for Wednesday",
+  "fecha": "December 1, 2026",
+  "noticia": "Mathurin (foot) is questionable for Wednesday's game against the Lakers."
+ },
+ {
+  "jugador": "Cormac Ryan",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "MIL",
+  "url": "https://www.rotowire.com/basketball/player/cormac-ryan-6351",
+  "estado": "No aparece en el parte",
+  "titular": "Solid display in G League win",
+  "fecha": "November 18, 2026",
+  "noticia": "Ryan notched 29 points (10-18 FG, 3-5 3Pt, 5-6 FT), eight rebounds, three assists, one steal and one block in 37 minutes during Tuesday's 103-96 G League win over the Windy City Bulls."
  },
  {
   "jugador": "Caleb Wilson",
@@ -98,9 +103,9 @@
   "equipo": "DAL",
   "url": "https://www.rotowire.com/basketball/player/tobi-lawal-6981",
   "estado": "No aparece en el parte",
-  "titular": "Won't play Monday",
-  "fecha": "November 29, 2026",
-  "noticia": "Lawal (groin) has been ruled out for Monday's game against the Celtics."
+  "titular": "Ruled out for Wednesday",
+  "fecha": "December 1, 2026",
+  "noticia": "Lawal (groin) won't play Wednesday versus the Magic."
  },
  {
   "jugador": "Zach LaVine",
@@ -113,18 +118,6 @@
   "titular": "Sidelined again Wednesday",
   "fecha": "December 1, 2026",
   "noticia": "LaVine (knee) is listed as out for Wednesday's game versus Phoenix."
- },
- {
-  "jugador": "Dominick Barlow",
-  "donde": [
-   "Celtics"
-  ],
-  "equipo": "PHI",
-  "url": "https://www.rotowire.com/basketball/player/dominick-barlow-5670",
-  "estado": "No aparece en el parte",
-  "titular": "Flirts with double-double Tuesday",
-  "fecha": "December 2, 2026",
-  "noticia": "Barlow recorded 16 points (8-12 FG), nine rebounds, one assist, one block and two steals across 30 minutes during Tuesday's 103-97 win over the Grizzlies."
  },
  {
   "jugador": "Norman Powell",
@@ -170,21 +163,9 @@
   "equipo": "DAL",
   "url": "https://www.rotowire.com/basketball/player/caleb-martin-4931",
   "estado": "No aparece en el parte",
-  "titular": "Doubtful for Wednesday",
-  "fecha": "December 1, 2026",
-  "noticia": "Martin (ankle) is doubtful for Wednesday's game against the Magic."
- },
- {
-  "jugador": "Stephon Castle",
-  "donde": [
-   "Galo State Warriors"
-  ],
-  "equipo": "SAS",
-  "url": "https://www.rotowire.com/basketball/player/stephon-castle-6250",
-  "estado": "No aparece en el parte",
-  "titular": "Flirts with triple-double",
-  "fecha": "November 30, 2026",
-  "noticia": "Castle tallied 27 points (10-22 FG, 5-13 3Pt, 2-3 FT), 11 rebounds, eight assists, one steal and two blocks in 36 minutes during Monday's 132-125 loss to Milwaukee."
+  "titular": "Not playing Wednesday",
+  "fecha": "December 2, 2026",
+  "noticia": "Martin (ankle) has been ruled out for Wednesday's game against the Magic."
  },
  {
   "jugador": "Immanuel Quickley",
@@ -245,6 +226,18 @@
   "titular": "Fails to return Monday",
   "fecha": "October 5, 2026",
   "noticia": "Hukporti didn't return to Monday's preseason game against the Knicks due to an Achilles injury and will undergo an MRI on Tuesday, Adam Aaronson of PhillyVoice.com reports. He didn't score (0-1 FG, 0-1 3Pt) and recorded one assist in five minutes before exiting."
+ },
+ {
+  "jugador": "Pelle Larsson",
+  "donde": [
+   "PENISLOVER"
+  ],
+  "equipo": "MIA",
+  "url": "https://www.rotowire.com/basketball/player/pelle-larsson-6013",
+  "estado": "No aparece en el parte",
+  "titular": "Questionable to return vs. Washington",
+  "fecha": "December 3, 2026",
+  "noticia": "Larsson is questionable to return to Thursday's game against the Wizards due to a right ankle sprain."
  },
  {
   "jugador": "Moritz Wagner",
