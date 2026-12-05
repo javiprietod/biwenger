@@ -12,18 +12,6 @@
   "noticia": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports."
  },
  {
-  "jugador": "Donte DiVincenzo",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "MIN",
-  "url": "https://www.rotowire.com/basketball/player/donte-divincenzo-4439",
-  "estado": "No aparece en el parte",
-  "titular": "Targeting late-season return",
-  "fecha": "October 5, 2026",
-  "noticia": "DiVincenzo (Achilles) remains confident that he'll return during the 2026-27 season, Jon Krawczynski of The Athletic reports."
- },
- {
   "jugador": "Ben Simmons",
   "donde": [
    "Mercado"
@@ -60,6 +48,18 @@
   "noticia": "Edwards will undergo arthroscopic right knee surgery and is expected to miss up to two months, Shams Charania of ESPN reports."
  },
  {
+  "jugador": "Shaedon Sharpe",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "POR",
+  "url": "https://www.rotowire.com/basketball/player/shaedon-sharpe-5693",
+  "estado": "No aparece en el parte",
+  "titular": "More competition coming",
+  "fecha": "July 31, 2026",
+  "noticia": "Sharpe could face increased competition for offensive opportunities after Portland acquired Ja Morant, according to Robert Ohman of Willamette Week."
+ },
+ {
   "jugador": "Bennedict Mathurin",
   "donde": [
    "Mercado"
@@ -84,28 +84,28 @@
   "noticia": "Ryan notched 29 points (10-18 FG, 3-5 3Pt, 5-6 FT), eight rebounds, three assists, one steal and one block in 37 minutes during Tuesday's 103-96 G League win over the Windy City Bulls."
  },
  {
-  "jugador": "Caleb Wilson",
+  "jugador": "Izaiyah Nelson",
   "donde": [
    "Mercado"
   ],
-  "equipo": "CHI",
-  "url": "https://www.rotowire.com/basketball/player/caleb-wilson-6926",
+  "equipo": "ORL",
+  "url": "https://www.rotowire.com/basketball/player/izaiyah-nelson-7006",
   "estado": "No aparece en el parte",
-  "titular": "Won't return Wednesday",
-  "fecha": "November 11, 2026",
-  "noticia": "Wilson won't return to Wednesday's game against the Spurs due to a right hand injury. He'll finish with 15 points (5-7 FG, 2-2 3Pt, 3-3 FT), five rebounds and one steal in 15 minutes."
+  "titular": "Making progress, still without timetable",
+  "fecha": "November 18, 2026",
+  "noticia": "Head coach Sean Sweeney said Wednesday that Nelson (ankle) has been doing \"some on-court stuff,\" though Sweeney added that the work has been \"minimal,\" Jason Beede of the Orlando Sentinel reports."
  },
  {
-  "jugador": "Tobi Lawal",
+  "jugador": "Ebuka Okorie",
   "donde": [
    "Mercado"
   ],
-  "equipo": "DAL",
-  "url": "https://www.rotowire.com/basketball/player/tobi-lawal-6981",
+  "equipo": "DET",
+  "url": "https://www.rotowire.com/basketball/player/ebuka-okorie-6990",
   "estado": "No aparece en el parte",
-  "titular": "Ruled out for Wednesday",
-  "fecha": "December 1, 2026",
-  "noticia": "Lawal (groin) won't play Wednesday versus the Magic."
+  "titular": "To miss at least two weeks",
+  "fecha": "November 24, 2026",
+  "noticia": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com."
  },
  {
   "jugador": "Zach LaVine",
@@ -120,6 +120,18 @@
   "noticia": "LaVine (knee) is listed as out for Wednesday's game versus Phoenix."
  },
  {
+  "jugador": "Donte DiVincenzo",
+  "donde": [
+   "Celtics"
+  ],
+  "equipo": "MIN",
+  "url": "https://www.rotowire.com/basketball/player/donte-divincenzo-4439",
+  "estado": "No aparece en el parte",
+  "titular": "Targeting late-season return",
+  "fecha": "October 5, 2026",
+  "noticia": "DiVincenzo (Achilles) remains confident that he'll return during the 2026-27 season, Jon Krawczynski of The Athletic reports."
+ },
+ {
   "jugador": "Norman Powell",
   "donde": [
    "Rueda"
@@ -130,6 +142,18 @@
   "titular": "Ruled out for Tuesday",
   "fecha": "November 30, 2026",
   "noticia": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks."
+ },
+ {
+  "jugador": "Luguentz Dort",
+  "donde": [
+   "Rueda"
+  ],
+  "equipo": "ATL",
+  "url": "https://www.rotowire.com/basketball/player/luguentz-dort-4808",
+  "estado": "No aparece en el parte",
+  "titular": "Questionable to return",
+  "fecha": "December 4, 2026",
+  "noticia": "Dort is questionable to return to Friday's game against the 76ers due to a left shoulder contusion, Kevin Chouinard of the Hawks' official site reports."
  },
  {
   "jugador": "Lauri Markkanen",
@@ -163,9 +187,9 @@
   "equipo": "DAL",
   "url": "https://www.rotowire.com/basketball/player/caleb-martin-4931",
   "estado": "No aparece en el parte",
-  "titular": "Not playing Wednesday",
-  "fecha": "December 2, 2026",
-  "noticia": "Martin (ankle) has been ruled out for Wednesday's game against the Magic."
+  "titular": "Doubtful for Friday",
+  "fecha": "December 3, 2026",
+  "noticia": "Martin (ankle) is doubtful for Friday's game against the Spurs."
  },
  {
   "jugador": "Immanuel Quickley",
