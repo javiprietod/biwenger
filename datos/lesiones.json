@@ -1,51 +1,15 @@
 [
  {
-  "jugador": "Rui Hachimura",
-  "donde": [
-   "Mi equipo"
-  ],
-  "equipo": "LAC",
-  "url": "https://www.rotowire.com/basketball/player/rui-hachimura-4778",
-  "estado": "No aparece en el parte",
-  "titular": "Listed as questionable",
-  "fecha": "December 2, 2026",
-  "noticia": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports."
- },
- {
-  "jugador": "Ben Simmons",
+  "jugador": "Myles Turner",
   "donde": [
    "Mercado"
   ],
-  "equipo": "SAC",
-  "url": "https://www.rotowire.com/basketball/player/ben-simmons-3849",
+  "equipo": "MIL",
+  "url": "https://www.rotowire.com/basketball/player/myles-turner-3725",
   "estado": "No aparece en el parte",
-  "titular": "Suffers torn Achilles",
-  "fecha": "October 18, 2026",
-  "noticia": "Simmons suffered a season-ending right Achilles tear during practice Sunday, Shams Charania of ESPN reports."
- },
- {
-  "jugador": "Jonathan Isaac",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "ORL",
-  "url": "https://www.rotowire.com/basketball/player/jonathan-isaac-4103",
-  "estado": "No aparece en el parte",
-  "titular": "Remains out",
-  "fecha": "November 21, 2026",
-  "noticia": "Isaac (knee) is out for Sunday's game against the Wizards."
- },
- {
-  "jugador": "Anthony Edwards",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "MIN",
-  "url": "https://www.rotowire.com/basketball/player/anthony-edwards-5110",
-  "estado": "No aparece en el parte",
-  "titular": "Set to undergo knee surgery",
-  "fecha": "October 27, 2026",
-  "noticia": "Edwards will undergo arthroscopic right knee surgery and is expected to miss up to two months, Shams Charania of ESPN reports."
+  "titular": "Ruled out for Monday",
+  "fecha": "November 29, 2026",
+  "noticia": "Turner (knee) won't play in Monday's game against the Spurs."
  },
  {
   "jugador": "Shaedon Sharpe",
@@ -60,30 +24,6 @@
   "noticia": "Sharpe could face increased competition for offensive opportunities after Portland acquired Ja Morant, according to Robert Ohman of Willamette Week."
  },
  {
-  "jugador": "Bennedict Mathurin",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "NOP",
-  "url": "https://www.rotowire.com/basketball/player/bennedict-mathurin-5698",
-  "estado": "No aparece en el parte",
-  "titular": "Iffy for Wednesday",
-  "fecha": "December 1, 2026",
-  "noticia": "Mathurin (foot) is questionable for Wednesday's game against the Lakers."
- },
- {
-  "jugador": "Cormac Ryan",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "MIL",
-  "url": "https://www.rotowire.com/basketball/player/cormac-ryan-6351",
-  "estado": "No aparece en el parte",
-  "titular": "Solid display in G League win",
-  "fecha": "November 18, 2026",
-  "noticia": "Ryan notched 29 points (10-18 FG, 3-5 3Pt, 5-6 FT), eight rebounds, three assists, one steal and one block in 37 minutes during Tuesday's 103-96 G League win over the Windy City Bulls."
- },
- {
   "jugador": "Izaiyah Nelson",
   "donde": [
    "Mercado"
@@ -91,21 +31,9 @@
   "equipo": "ORL",
   "url": "https://www.rotowire.com/basketball/player/izaiyah-nelson-7006",
   "estado": "No aparece en el parte",
-  "titular": "Making progress, still without timetable",
-  "fecha": "November 18, 2026",
-  "noticia": "Head coach Sean Sweeney said Wednesday that Nelson (ankle) has been doing \"some on-court stuff,\" though Sweeney added that the work has been \"minimal,\" Jason Beede of the Orlando Sentinel reports."
- },
- {
-  "jugador": "Ebuka Okorie",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "DET",
-  "url": "https://www.rotowire.com/basketball/player/ebuka-okorie-6990",
-  "estado": "No aparece en el parte",
-  "titular": "To miss at least two weeks",
-  "fecha": "November 24, 2026",
-  "noticia": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com."
+  "titular": "Still without return timetable",
+  "fecha": "November 29, 2026",
+  "noticia": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons."
  },
  {
   "jugador": "Zach LaVine",
@@ -118,6 +46,18 @@
   "titular": "Sidelined again Wednesday",
   "fecha": "December 1, 2026",
   "noticia": "LaVine (knee) is listed as out for Wednesday's game versus Phoenix."
+ },
+ {
+  "jugador": "Paul Reed",
+  "donde": [
+   "Antony Jordan"
+  ],
+  "equipo": "DET",
+  "url": "https://www.rotowire.com/basketball/player/paul-reed-5124",
+  "estado": "No aparece en el parte",
+  "titular": "Heads to locker room Saturday",
+  "fecha": "December 5, 2026",
+  "noticia": "Reed headed back to the locker room after twisting his right ankle during Saturday's game against the Celtics, Bobby Krivitsky of Forbes.com reports."
  },
  {
   "jugador": "Donte DiVincenzo",
@@ -139,9 +79,9 @@
   "equipo": "CHI",
   "url": "https://www.rotowire.com/basketball/player/norman-powell-3726",
   "estado": "No aparece en el parte",
-  "titular": "Ruled out for Tuesday",
-  "fecha": "November 30, 2026",
-  "noticia": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks."
+  "titular": "Not ready to return",
+  "fecha": "December 2, 2026",
+  "noticia": "Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers."
  },
  {
   "jugador": "Luguentz Dort",
@@ -168,18 +108,6 @@
   "noticia": "Markkanen is out for Tuesday's game versus the Heat with a right wrist sprain."
  },
  {
-  "jugador": "Brandon Ingram",
-  "donde": [
-   "Galo State Warriors"
-  ],
-  "equipo": "LAC",
-  "url": "https://www.rotowire.com/basketball/player/brandon-ingram-3861",
-  "estado": "No aparece en el parte",
-  "titular": "Nets 18 points with full line in win",
-  "fecha": "December 1, 2026",
-  "noticia": "Ingram logged 18 points (6-16 FG, 4-6 3Pt, 2-3 FT), six rebounds, nine assists, two blocks and four steals over 34 minutes during Tuesday's 104-94 win over the Suns."
- },
- {
   "jugador": "Caleb Martin",
   "donde": [
    "Galo State Warriors"
@@ -190,18 +118,6 @@
   "titular": "Doubtful for Friday",
   "fecha": "December 3, 2026",
   "noticia": "Martin (ankle) is doubtful for Friday's game against the Spurs."
- },
- {
-  "jugador": "Immanuel Quickley",
-  "donde": [
-   "Dolla"
-  ],
-  "equipo": "TOR",
-  "url": "https://www.rotowire.com/basketball/player/immanuel-quickley-5201",
-  "estado": "No aparece en el parte",
-  "titular": "Flirts with double-double in loss",
-  "fecha": "December 2, 2026",
-  "noticia": "Quickley logged 15 points (6-14 FG, 3-6 3Pt), three rebounds, nine assists and one steal over 33 minutes during Tuesday's 119-114 loss to the Rockets."
  },
  {
   "jugador": "Jimmy Butler",
@@ -216,16 +132,16 @@
   "noticia": "The Warriors hope to have Butler (knee) back early in 2027, per Keith Watkins of Yahoo Sports."
  },
  {
-  "jugador": "Karl-Anthony Towns",
+  "jugador": "Jarrett Allen",
   "donde": [
    "PENISLOVER"
   ],
-  "equipo": "NYK",
-  "url": "https://www.rotowire.com/basketball/player/karl-anthony-towns-3741",
+  "equipo": "CLE",
+  "url": "https://www.rotowire.com/basketball/player/jarrett-allen-4122",
   "estado": "No aparece en el parte",
-  "titular": "Double-doubles with seven dimes",
-  "fecha": "December 1, 2026",
-  "noticia": "Towns racked up 23 points (10-15 FG, 2-5 3Pt, 1-1 FT), 13 rebounds, seven assists and one block over 32 minutes in Tuesday's 123-117 loss to the Bulls."
+  "titular": "Double-doubles in win",
+  "fecha": "December 3, 2026",
+  "noticia": "Allen amassed 22 points (7-9 FG, 8-12 FT), 12 rebounds, two blocks and one assist across 32 minutes in Thursday's 116-104 win over the Bulls."
  },
  {
   "jugador": "Jaylen Clark",
@@ -259,9 +175,9 @@
   "equipo": "MIA",
   "url": "https://www.rotowire.com/basketball/player/pelle-larsson-6013",
   "estado": "No aparece en el parte",
-  "titular": "Questionable to return vs. Washington",
+  "titular": "Won't return Thursday",
   "fecha": "December 3, 2026",
-  "noticia": "Larsson is questionable to return to Thursday's game against the Wizards due to a right ankle sprain."
+  "noticia": "Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports."
  },
  {
   "jugador": "Moritz Wagner",
@@ -310,17 +226,5 @@
   "titular": "Not ready to return",
   "fecha": "December 1, 2026",
   "noticia": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies."
- },
- {
-  "jugador": "Ajay Mitchell",
-  "donde": [
-   "Vamosnomejodas"
-  ],
-  "equipo": "OKC",
-  "url": "https://www.rotowire.com/basketball/player/ajay-mitchell-6289",
-  "estado": "No aparece en el parte",
-  "titular": "Delivers strong all-around performance",
-  "fecha": "December 1, 2026",
-  "noticia": "Mitchell logged 16 points (7-14 FG, 1-4 3Pt, 1-1 FT), six rebounds, seven assists, one block and one steal in 35 minutes during Monday's 109-101 win over the Nets."
  }
 ]
