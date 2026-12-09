@@ -1,5 +1,17 @@
 [
  {
+  "jugador": "Luka Doncic",
+  "donde": [
+   "Mi equipo"
+  ],
+  "equipo": "LAL",
+  "url": "https://www.rotowire.com/basketball/player/luka-doncic-4396",
+  "estado": "No aparece en el parte",
+  "titular": "Just shy of triple-double Sunday",
+  "fecha": "December 6, 2026",
+  "noticia": "Doncic finished with 27 points (8-22 FG, 3-10 3Pt, 8-10 FT), 10 rebounds, eight assists and one steal across 37 minutes in Sunday's 117-113 win over the Thunder."
+ },
+ {
   "jugador": "Myles Turner",
   "donde": [
    "Mi equipo"
@@ -12,23 +24,16 @@
   "noticia": "Turner (knee) won't play in Monday's game against the Spurs."
  },
  {
-  "jugador": "OG Anunoby",
+  "jugador": "Luke Kornet",
   "donde": [
    "Mercado"
   ],
-  "equipo": "NYK",
-  "url": "https://www.rotowire.com/basketball/player/og-anunoby-4121",
+  "equipo": "SAS",
+  "url": "https://www.rotowire.com/basketball/player/luke-kornet-4151",
   "estado": "No aparece en el parte",
-  "titular": "Battling hamstring tightness",
-  "fecha": "December 5, 2026",
-  "noticia": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness."
- },
- {
-  "jugador": "Scotty Pippen Jr.",
-  "donde": [
-   "Mercado"
-  ],
-  "error": "no encontrado en RotoWire"
+  "titular": "Starting sans Wembanyama Monday",
+  "fecha": "November 30, 2026",
+  "noticia": "Kornet will join the starting lineup for Monday's game against the Bucks, Cameron Ezeir reports."
  },
  {
   "jugador": "Julian Reese",
@@ -41,18 +46,6 @@
   "titular": "Transferred to NBA",
   "fecha": "November 16, 2026",
   "noticia": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday."
- },
- {
-  "jugador": "Mouhamed Gueye",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "ATL",
-  "url": "https://www.rotowire.com/basketball/player/mouhamed-gueye-5968",
-  "estado": "No aparece en el parte",
-  "titular": "Out 3-to-4 months with foot injury",
-  "fecha": "July 15, 2026",
-  "noticia": "Gueye underwent surgery Tuesday to repair a fractured left foot that he suffered during a workout last week, Brad Rowland of the Locked On Podcast Network reports."
  },
  {
   "jugador": "Nolan Traore",
@@ -91,18 +84,6 @@
   "noticia": "Reed exited to the locker room after twisting his right ankle during Saturday's game against the Celtics, Bobby Krivitsky of Forbes.com reports."
  },
  {
-  "jugador": "Cedric Coward",
-  "donde": [
-   "Antony Jordan"
-  ],
-  "equipo": "MEM",
-  "url": "https://www.rotowire.com/basketball/player/cedric-coward-6592",
-  "estado": "No aparece en el parte",
-  "titular": "Double-double marred by five turnovers",
-  "fecha": "December 3, 2026",
-  "noticia": "Coward amassed 12 points (4-12 FG, 2-8 3Pt, 2-2 FT), 10 rebounds and three assists in 32 minutes during Wednesday's 97-89 loss to the Pistons."
- },
- {
   "jugador": "Donte DiVincenzo",
   "donde": [
    "Celtics"
@@ -135,9 +116,9 @@
   "equipo": "CHI",
   "url": "https://www.rotowire.com/basketball/player/norman-powell-3726",
   "estado": "No aparece en el parte",
-  "titular": "Officially doubtful for Monday",
-  "fecha": "December 6, 2026",
-  "noticia": "Powell (hamstring) is listed as doubtful for Monday's game against the Nets."
+  "titular": "Practices in full Wednesday",
+  "fecha": "December 9, 2026",
+  "noticia": "Powell (hamstring) was a full participant in Wednesday's practice, K.C. Johnson of Chicago Sports Network reports."
  },
  {
   "jugador": "Jamal Murray",
@@ -147,9 +128,21 @@
   "equipo": "DEN",
   "url": "https://www.rotowire.com/basketball/player/jamal-murray-3882",
   "estado": "No aparece en el parte",
-  "titular": "Scores 39 points in losing effort",
-  "fecha": "December 2, 2026",
-  "noticia": "Murray finished with 39 points (14-23 FG, 7-9 3Pt, 4-4 FT), three rebounds, three assists, one steal and one block over 36 minutes in Wednesday's 119-103 loss to Philadelphia."
+  "titular": "Leaves game early with ankle injury",
+  "fecha": "December 7, 2026",
+  "noticia": "Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Kings."
+ },
+ {
+  "jugador": "OG Anunoby",
+  "donde": [
+   "Galo State Warriors"
+  ],
+  "equipo": "NYK",
+  "url": "https://www.rotowire.com/basketball/player/og-anunoby-4121",
+  "estado": "No aparece en el parte",
+  "titular": "Fully practicing",
+  "fecha": "December 8, 2026",
+  "noticia": "Anunoby (hamstring) practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York."
  },
  {
   "jugador": "Caleb Martin",
@@ -174,6 +167,18 @@
   "titular": "Will miss at least one month",
   "fecha": "November 11, 2026",
   "noticia": "Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports."
+ },
+ {
+  "jugador": "Mouhamed Gueye",
+  "donde": [
+   "Dolla"
+  ],
+  "equipo": "ATL",
+  "url": "https://www.rotowire.com/basketball/player/mouhamed-gueye-5968",
+  "estado": "No aparece en el parte",
+  "titular": "Out 3-to-4 months with foot injury",
+  "fecha": "July 15, 2026",
+  "noticia": "Gueye underwent surgery Tuesday to repair a fractured left foot that he suffered during a workout last week, Brad Rowland of the Locked On Podcast Network reports."
  },
  {
   "jugador": "Jimmy Butler",
@@ -210,6 +215,18 @@
   "titular": "Fails to return Monday",
   "fecha": "October 5, 2026",
   "noticia": "Hukporti didn't return to Monday's preseason game against the Knicks due to an Achilles injury and will undergo an MRI on Tuesday, Adam Aaronson of PhillyVoice.com reports. He didn't score (0-1 FG, 0-1 3Pt) and recorded one assist in five minutes before exiting."
+ },
+ {
+  "jugador": "Austin Reaves",
+  "donde": [
+   "Vamosnomejodas"
+  ],
+  "equipo": "LAL",
+  "url": "https://www.rotowire.com/basketball/player/austin-reaves-5334",
+  "estado": "No aparece en el parte",
+  "titular": "Drops 26 points in road victory",
+  "fecha": "December 7, 2026",
+  "noticia": "Reaves racked up 26 points (9-18 FG, 2-8 3Pt, 6-6 FT), five rebounds, six assists and two steals over 39 minutes during Sunday's 117-113 victory over the Thunder."
  },
  {
   "jugador": "Jaden McDaniels",
