@@ -36,6 +36,18 @@
   "noticia": "Prince (knee) underwent surgery to address lingering issues and has no timeline for a return, Hunter Patterson of The Athletic reports."
  },
  {
+  "jugador": "Felix Okpara",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "WAS",
+  "url": "https://www.rotowire.com/basketball/player/felix-okpara-7005",
+  "estado": "No aparece en el parte",
+  "titular": "Appears in G League",
+  "fecha": "November 21, 2026",
+  "noticia": "Okpara (back) tallied six points (2-5 FG, 0-1 3Pt, 1-2 FT) and four rebounds in 12 minutes during Friday's 114-102 G League loss to the Maine Celtics."
+ },
+ {
   "jugador": "Sergio de Larrea",
   "donde": [
    "Mercado"
@@ -104,40 +116,21 @@
   "equipo": "NYK",
   "url": "https://www.rotowire.com/basketball/player/og-anunoby-4121",
   "estado": "No aparece en el parte",
-  "titular": "Unlikely to play Thursday",
-  "fecha": "December 9, 2026",
-  "noticia": "Anunoby (hamstring) is doubtful for Thursday's game against the Hornets."
+  "titular": "Downgraded to out",
+  "fecha": "December 10, 2026",
+  "noticia": "Anunoby (hamstring) is out for Thursday's game against Charlotte."
  },
  {
-  "jugador": "Lauri Markkanen",
+  "jugador": "Dylan Harper",
   "donde": [
-   "latengocomowemby"
+   "Galo State Warriors"
   ],
-  "equipo": "UTA",
-  "url": "https://www.rotowire.com/basketball/player/lauri-markkanen-4119",
+  "equipo": "SAS",
+  "url": "https://www.rotowire.com/basketball/player/dylan-harper-6549",
   "estado": "No aparece en el parte",
-  "titular": "Limited practice participant",
-  "fecha": "December 8, 2026",
-  "noticia": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports."
- },
- {
-  "jugador": "P.J. Washington",
-  "donde": [
-   "latengocomowemby"
-  ],
-  "equipo": "DAL",
-  "url": "https://www.rotowire.com/basketball/player/pj-washington-4781",
-  "estado": "No aparece en el parte",
-  "titular": "Questionable with illness",
-  "fecha": "December 9, 2026",
-  "noticia": "Washington (illness) is questionable for Thursday's game against Portland."
- },
- {
-  "jugador": "Terrence Shannon Jr.",
-  "donde": [
-   "latengocomowemby"
-  ],
-  "error": "no encontrado en RotoWire"
+  "titular": "Iffy for Friday",
+  "fecha": "December 10, 2026",
+  "noticia": "Harper (ankle) is listed as questionable for Friday's game against Boston."
  },
  {
   "jugador": "Mouhamed Gueye",
@@ -147,9 +140,9 @@
   "equipo": "ATL",
   "url": "https://www.rotowire.com/basketball/player/mouhamed-gueye-5968",
   "estado": "No aparece en el parte",
-  "titular": "Out 3-to-4 months with foot injury",
-  "fecha": "July 15, 2026",
-  "noticia": "Gueye underwent surgery Tuesday to repair a fractured left foot that he suffered during a workout last week, Brad Rowland of the Locked On Podcast Network reports."
+  "titular": "To be re-evaluated in four weeks",
+  "fecha": "November 12, 2026",
+  "noticia": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports."
  },
  {
   "jugador": "Jimmy Butler",
@@ -159,9 +152,9 @@
   "equipo": "GSW",
   "url": "https://www.rotowire.com/basketball/player/jimmy-butler-3231",
   "estado": "No aparece en el parte",
-  "titular": "Still months away from returning",
-  "fecha": "October 2, 2026",
-  "noticia": "The Warriors hope to have Butler (knee) back early in 2027, per Keith Watkins of Yahoo Sports."
+  "titular": "Targeting January-to-February return",
+  "fecha": "October 16, 2026",
+  "noticia": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports."
  },
  {
   "jugador": "Jaylen Clark",
@@ -195,21 +188,9 @@
   "equipo": "DET",
   "url": "https://www.rotowire.com/basketball/player/jalen-duren-5703",
   "estado": "No aparece en el parte",
-  "titular": "Out at least one more week",
-  "fecha": "December 2, 2026",
-  "noticia": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports."
- },
- {
-  "jugador": "DeAndre Jordan",
-  "donde": [
-   "Impredictables"
-  ],
-  "equipo": "NOP",
-  "url": "https://www.rotowire.com/basketball/player/deandre-jordan-2929",
-  "estado": "No aparece en el parte",
-  "titular": "Now questionable Thursday",
-  "fecha": "December 10, 2026",
-  "noticia": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets."
+  "titular": "Not ready to return",
+  "fecha": "December 9, 2026",
+  "noticia": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports."
  },
  {
   "jugador": "Moritz Wagner",
