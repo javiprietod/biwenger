@@ -12,28 +12,28 @@
   "noticia": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports."
  },
  {
-  "jugador": "Myles Turner",
-  "donde": [
-   "Mi equipo"
-  ],
-  "equipo": "MIL",
-  "url": "https://www.rotowire.com/basketball/player/myles-turner-3725",
-  "estado": "No aparece en el parte",
-  "titular": "Ruled out for Monday",
-  "fecha": "November 29, 2026",
-  "noticia": "Turner (knee) won't play in Monday's game against the Spurs."
- },
- {
-  "jugador": "Taurean Prince",
+  "jugador": "Quenton Jackson",
   "donde": [
    "Mercado"
   ],
-  "equipo": "DET",
-  "url": "https://www.rotowire.com/basketball/player/taurean-prince-3858",
+  "equipo": "IND",
+  "url": "https://www.rotowire.com/basketball/player/quenton-jackson-5755",
   "estado": "No aparece en el parte",
-  "titular": "Has no return timeline",
-  "fecha": "November 20, 2026",
-  "noticia": "Prince (knee) underwent surgery to address lingering issues and has no timeline for a return, Hunter Patterson of The Athletic reports."
+  "titular": "Doesn't return Wednesday",
+  "fecha": "December 3, 2026",
+  "noticia": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes."
+ },
+ {
+  "jugador": "Richie Saunders",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "MEM",
+  "url": "https://www.rotowire.com/basketball/player/richie-saunders-7000",
+  "estado": "No aparece en el parte",
+  "titular": "Heading to G League",
+  "fecha": "October 25, 2026",
+  "noticia": "Saunders (knee) will begin his professional career with the G League's Memphis Hustle, per RealGM."
  },
  {
   "jugador": "Felix Okpara",
@@ -43,21 +43,9 @@
   "equipo": "WAS",
   "url": "https://www.rotowire.com/basketball/player/felix-okpara-7005",
   "estado": "No aparece en el parte",
-  "titular": "Appears in G League",
-  "fecha": "November 21, 2026",
-  "noticia": "Okpara (back) tallied six points (2-5 FG, 0-1 3Pt, 1-2 FT) and four rebounds in 12 minutes during Friday's 114-102 G League loss to the Maine Celtics."
- },
- {
-  "jugador": "Sergio de Larrea",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "DAL",
-  "url": "https://www.rotowire.com/basketball/player/sergio-de-larrea-6593",
-  "estado": "No aparece en el parte",
-  "titular": "Continues to miss time",
-  "fecha": "November 17, 2026",
-  "noticia": "De Larrea (knee) is listed as out for Wednesday's game against the Warriors."
+  "titular": "Receives five-game ban in G League",
+  "fecha": "November 29, 2026",
+  "noticia": "Okpara didn't play in Sunday's 138-129 G League win over the Westchester Knicks after being suspended for five games."
  },
  {
   "jugador": "Zach LaVine",
@@ -109,6 +97,18 @@
   "noticia": "Dort (shoulder) won't return to Friday's game against the 76ers."
  },
  {
+  "jugador": "Jusuf Nurkic",
+  "donde": [
+   "Rueda"
+  ],
+  "equipo": "UTA",
+  "url": "https://www.rotowire.com/basketball/player/jusuf-nurkic-3580",
+  "estado": "No aparece en el parte",
+  "titular": "Flirts with triple-double in victory",
+  "fecha": "December 9, 2026",
+  "noticia": "Nurkic posted six points (2-2 FG, 2-2 FT), eight rebounds, seven assists and one steal over 19 minutes during Sunday's 136-109 win over Milwaukee."
+ },
+ {
   "jugador": "OG Anunoby",
   "donde": [
    "Galo State Warriors"
@@ -121,28 +121,28 @@
   "noticia": "Anunoby (hamstring) is out for Thursday's game against Charlotte."
  },
  {
-  "jugador": "Dylan Harper",
+  "jugador": "Charles Bassey",
   "donde": [
-   "Galo State Warriors"
+   "Shaquille O'Meal"
   ],
-  "equipo": "SAS",
-  "url": "https://www.rotowire.com/basketball/player/dylan-harper-6549",
+  "equipo": "GSW",
+  "url": "https://www.rotowire.com/basketball/player/charles-bassey-4833",
   "estado": "No aparece en el parte",
-  "titular": "Iffy for Friday",
+  "titular": "Rejoining starting unit Thursday",
   "fecha": "December 10, 2026",
-  "noticia": "Harper (ankle) is listed as questionable for Friday's game against Boston."
+  "noticia": "Bassey will start Thursday's game against the Nuggets, Anthony Slater of ESPN.com reports."
  },
  {
-  "jugador": "Mouhamed Gueye",
+  "jugador": "Taurean Prince",
   "donde": [
    "Dolla"
   ],
-  "equipo": "ATL",
-  "url": "https://www.rotowire.com/basketball/player/mouhamed-gueye-5968",
+  "equipo": "DET",
+  "url": "https://www.rotowire.com/basketball/player/taurean-prince-3858",
   "estado": "No aparece en el parte",
-  "titular": "To be re-evaluated in four weeks",
-  "fecha": "November 12, 2026",
-  "noticia": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports."
+  "titular": "Has no return timeline",
+  "fecha": "November 20, 2026",
+  "noticia": "Prince (knee) underwent surgery to address lingering issues and has no timeline for a return, Hunter Patterson of The Athletic reports."
  },
  {
   "jugador": "Jimmy Butler",
@@ -179,6 +179,18 @@
   "titular": "Fails to return Monday",
   "fecha": "October 5, 2026",
   "noticia": "Hukporti didn't return to Monday's preseason game against the Knicks due to an Achilles injury and will undergo an MRI on Tuesday, Adam Aaronson of PhillyVoice.com reports. He didn't score (0-1 FG, 0-1 3Pt) and recorded one assist in five minutes before exiting."
+ },
+ {
+  "jugador": "Pelle Larsson",
+  "donde": [
+   "PENISLOVER"
+  ],
+  "equipo": "MIA",
+  "url": "https://www.rotowire.com/basketball/player/pelle-larsson-6013",
+  "estado": "No aparece en el parte",
+  "titular": "Doubtful for Saturday",
+  "fecha": "December 11, 2026",
+  "noticia": "Larsson (ankle) is doubtful for Saturday's game against the Knicks."
  },
  {
   "jugador": "Jalen Duren",
