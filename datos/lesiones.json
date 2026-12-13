@@ -12,6 +12,30 @@
   "noticia": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports."
  },
  {
+  "jugador": "Jaylen Brown",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "PHI",
+  "url": "https://www.rotowire.com/basketball/player/jaylen-brown-3894",
+  "estado": "No aparece en el parte",
+  "titular": "Won't play Thursday",
+  "fecha": "December 9, 2026",
+  "noticia": "Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports."
+ },
+ {
+  "jugador": "Jrue Holiday",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "POR",
+  "url": "https://www.rotowire.com/basketball/player/jrue-holiday-3029",
+  "estado": "No aparece en el parte",
+  "titular": "Ruled out for Thursday",
+  "fecha": "December 9, 2026",
+  "noticia": "Holiday (shoulder) is out for Thursday's game in Dallas."
+ },
+ {
   "jugador": "Quenton Jackson",
   "donde": [
    "Mercado"
@@ -22,6 +46,18 @@
   "titular": "Doesn't return Wednesday",
   "fecha": "December 3, 2026",
   "noticia": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes."
+ },
+ {
+  "jugador": "Collin Murray-Boyles",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "TOR",
+  "url": "https://www.rotowire.com/basketball/player/collin-murray-boyles-6585",
+  "estado": "No aparece en el parte",
+  "titular": "Battling bruised shin",
+  "fecha": "December 12, 2026",
+  "noticia": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports."
  },
  {
   "jugador": "Richie Saunders",
@@ -36,28 +72,16 @@
   "noticia": "Saunders (knee) will begin his professional career with the G League's Memphis Hustle, per RealGM."
  },
  {
-  "jugador": "Felix Okpara",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "WAS",
-  "url": "https://www.rotowire.com/basketball/player/felix-okpara-7005",
-  "estado": "No aparece en el parte",
-  "titular": "Receives five-game ban in G League",
-  "fecha": "November 29, 2026",
-  "noticia": "Okpara didn't play in Sunday's 138-129 G League win over the Westchester Knicks after being suspended for five games."
- },
- {
-  "jugador": "Zach LaVine",
+  "jugador": "Neemias Queta",
   "donde": [
    "Antony Jordan"
   ],
-  "equipo": "SAC",
-  "url": "https://www.rotowire.com/basketball/player/zach-lavine-3597",
+  "equipo": "BOS",
+  "url": "https://www.rotowire.com/basketball/player/neemias-queta-5333",
   "estado": "No aparece en el parte",
-  "titular": "Sidelined again Wednesday",
-  "fecha": "December 1, 2026",
-  "noticia": "LaVine (knee) is listed as out for Wednesday's game versus Phoenix."
+  "titular": "Questionable for Sunday",
+  "fecha": "December 12, 2026",
+  "noticia": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports."
  },
  {
   "jugador": "Paul Reed",
@@ -84,6 +108,18 @@
   "noticia": "DiVincenzo (Achilles) was assigned to the G League's Iowa Wolves on Monday."
  },
  {
+  "jugador": "Franz Wagner",
+  "donde": [
+   "Celtics"
+  ],
+  "equipo": "ORL",
+  "url": "https://www.rotowire.com/basketball/player/franz-wagner-5370",
+  "estado": "No aparece en el parte",
+  "titular": "Struggles with turnovers in loss",
+  "fecha": "December 11, 2026",
+  "noticia": "Wagner racked up 21 points (8-20 FG, 0-6 3Pt, 5-5 FT), five rebounds, seven assists, one block and one steal in 38 minutes during Thursday's 106-101 loss to the Bulls."
+ },
+ {
   "jugador": "Luguentz Dort",
   "donde": [
    "Rueda",
@@ -97,40 +133,47 @@
   "noticia": "Dort (shoulder) won't return to Friday's game against the 76ers."
  },
  {
-  "jugador": "Jusuf Nurkic",
+  "jugador": "Norman Powell",
   "donde": [
    "Rueda"
   ],
-  "equipo": "UTA",
-  "url": "https://www.rotowire.com/basketball/player/jusuf-nurkic-3580",
+  "equipo": "CHI",
+  "url": "https://www.rotowire.com/basketball/player/norman-powell-3726",
   "estado": "No aparece en el parte",
-  "titular": "Flirts with triple-double in victory",
-  "fecha": "December 9, 2026",
-  "noticia": "Nurkic posted six points (2-2 FG, 2-2 FT), eight rebounds, seven assists and one steal over 19 minutes during Sunday's 136-109 win over Milwaukee."
+  "titular": "Drops 14 points in return",
+  "fecha": "December 11, 2026",
+  "noticia": "Powell contributed 14 points (6-13 FG, 1-4 3Pt, 1-1 FT), one rebound and two assists over 26 minutes during Thursday's 106-101 win over the Magic."
  },
  {
-  "jugador": "OG Anunoby",
+  "jugador": "Dylan Harper",
   "donde": [
    "Galo State Warriors"
   ],
-  "equipo": "NYK",
-  "url": "https://www.rotowire.com/basketball/player/og-anunoby-4121",
+  "equipo": "SAS",
+  "url": "https://www.rotowire.com/basketball/player/dylan-harper-6549",
   "estado": "No aparece en el parte",
-  "titular": "Downgraded to out",
-  "fecha": "December 10, 2026",
-  "noticia": "Anunoby (hamstring) is out for Thursday's game against Charlotte."
+  "titular": "Clunky performance Friday",
+  "fecha": "December 12, 2026",
+  "noticia": "Harper supplied 11 points (5-14 FG, 0-3 3Pt, 1-1 FT), four rebounds, seven assists and one steal across 32 minutes during Friday's 94-84 loss to the Celtics."
  },
  {
-  "jugador": "Charles Bassey",
+  "jugador": "Payton Pritchard",
   "donde": [
-   "Shaquille O'Meal"
+   "latengocomowemby"
   ],
-  "equipo": "GSW",
-  "url": "https://www.rotowire.com/basketball/player/charles-bassey-4833",
+  "equipo": "BOS",
+  "url": "https://www.rotowire.com/basketball/player/payton-pritchard-5131",
   "estado": "No aparece en el parte",
-  "titular": "Rejoining starting unit Thursday",
-  "fecha": "December 10, 2026",
-  "noticia": "Bassey will start Thursday's game against the Nuggets, Anthony Slater of ESPN.com reports."
+  "titular": "Cools off in victory Friday",
+  "fecha": "December 12, 2026",
+  "noticia": "Pritchard ended Friday's 94-84 victory over the Spurs with seven points (3-13 FG, 1-7 3Pt), one rebound, two assists, one block and one steal across 27 minutes."
+ },
+ {
+  "jugador": "Terrence Shannon Jr.",
+  "donde": [
+   "latengocomowemby"
+  ],
+  "error": "no encontrado en RotoWire"
  },
  {
   "jugador": "Taurean Prince",
@@ -143,6 +186,18 @@
   "titular": "Has no return timeline",
   "fecha": "November 20, 2026",
   "noticia": "Prince (knee) underwent surgery to address lingering issues and has no timeline for a return, Hunter Patterson of The Athletic reports."
+ },
+ {
+  "jugador": "Keegan Murray",
+  "donde": [
+   "Dolla"
+  ],
+  "equipo": "SAC",
+  "url": "https://www.rotowire.com/basketball/player/keegan-murray-5699",
+  "estado": "No aparece en el parte",
+  "titular": "Flirts with double-double in win",
+  "fecha": "December 11, 2026",
+  "noticia": "Murray racked up 15 points (6-14 FG, 2-6 3Pt, 1-1 FT), nine rebounds, two assists, one block and two steals over 38 minutes during Thursday's 109-106 win over the Timberwolves."
  },
  {
   "jugador": "Jimmy Butler",
@@ -164,9 +219,9 @@
   "equipo": "MIN",
   "url": "https://www.rotowire.com/basketball/player/jaylen-clark-5972",
   "estado": "No aparece en el parte",
-  "titular": "Won't play Thursday",
-  "fecha": "December 9, 2026",
-  "noticia": "Clark (hamstring) is out for Thursday's game in Sacramento."
+  "titular": "Questionable for Saturday",
+  "fecha": "December 11, 2026",
+  "noticia": "Clark (hamstring) is listed as questionable for Saturday's game against the Suns, Dane Moore of 'The Dane Moore NBA Podcast' reports."
  },
  {
   "jugador": "Ariel Hukporti",
