@@ -7,9 +7,9 @@
   "equipo": "LAL",
   "url": "https://www.rotowire.com/basketball/player/luka-doncic-4396",
   "estado": "No aparece en el parte",
-  "titular": "Won't play Thursday",
-  "fecha": "December 9, 2026",
-  "noticia": "Doncic (calf) has been ruled out for Thursday's game against the Jazz."
+  "titular": "Won't play Monday",
+  "fecha": "December 13, 2026",
+  "noticia": "Doncic (calf) is out for Monday's game against the Pelicans."
  },
  {
   "jugador": "Jaylen Brown",
@@ -31,9 +31,9 @@
   "equipo": "POR",
   "url": "https://www.rotowire.com/basketball/player/jrue-holiday-3029",
   "estado": "No aparece en el parte",
-  "titular": "Ruled out for Thursday",
-  "fecha": "December 9, 2026",
-  "noticia": "Holiday (shoulder) is out for Thursday's game in Dallas."
+  "titular": "Ruled out for Saturday",
+  "fecha": "December 11, 2026",
+  "noticia": "Holiday (shoulder) won't play in Saturday's game against the Hawks."
  },
  {
   "jugador": "Keldon Johnson",
@@ -72,18 +72,6 @@
   "noticia": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports."
  },
  {
-  "jugador": "Neemias Queta",
-  "donde": [
-   "Antony Jordan"
-  ],
-  "equipo": "BOS",
-  "url": "https://www.rotowire.com/basketball/player/neemias-queta-5333",
-  "estado": "No aparece en el parte",
-  "titular": "Won't play versus Brooklyn",
-  "fecha": "December 13, 2026",
-  "noticia": "Queta (rest) is listed as out for Sunday's game versus the Nets."
- },
- {
   "jugador": "Paul Reed",
   "donde": [
    "Antony Jordan"
@@ -94,18 +82,6 @@
   "titular": "Remaining out Sunday",
   "fecha": "December 12, 2026",
   "noticia": "Reed (ankle) has been ruled out for Sunday's game against the Pacers."
- },
- {
-  "jugador": "Khaman Maluach",
-  "donde": [
-   "Antony Jordan"
-  ],
-  "equipo": "PHX",
-  "url": "https://www.rotowire.com/basketball/player/khaman-maluach-6542",
-  "estado": "No aparece en el parte",
-  "titular": "Perfect from field in loss",
-  "fecha": "December 7, 2026",
-  "noticia": "Maluach produced 10 points (4-4 FG, 2-3 FT), seven rebounds and three assists across 25 minutes during Sunday's 121-110 loss to the Rockets."
  },
  {
   "jugador": "Donte DiVincenzo",
@@ -130,42 +106,6 @@
   "titular": "Won't return Saturday",
   "fecha": "December 12, 2026",
   "noticia": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando."
- },
- {
-  "jugador": "Dominick Barlow",
-  "donde": [
-   "Celtics"
-  ],
-  "equipo": "PHI",
-  "url": "https://www.rotowire.com/basketball/player/dominick-barlow-5670",
-  "estado": "No aparece en el parte",
-  "titular": "Available to suit up Monday",
-  "fecha": "December 14, 2026",
-  "noticia": "Barlow (knee) is listed as available for Monday's game versus Orlando."
- },
- {
-  "jugador": "Luguentz Dort",
-  "donde": [
-   "Rueda"
-  ],
-  "equipo": "ATL",
-  "url": "https://www.rotowire.com/basketball/player/luguentz-dort-4808",
-  "estado": "No aparece en el parte",
-  "titular": "Iffy for Monday",
-  "fecha": "December 13, 2026",
-  "noticia": "Dort (shoulder) is listed as questionable for Monday's game against the Suns."
- },
- {
-  "jugador": "Kyshawn George",
-  "donde": [
-   "Rueda"
-  ],
-  "equipo": "WAS",
-  "url": "https://www.rotowire.com/basketball/player/kyshawn-george-6269",
-  "estado": "No aparece en el parte",
-  "titular": "Questionable for Monday",
-  "fecha": "December 13, 2026",
-  "noticia": "George (wrist) is listed as questionable for Monday's game against the Celtics."
  },
  {
   "jugador": "Dylan Harper",
@@ -257,18 +197,6 @@
   "titular": "Fails to return Monday",
   "fecha": "October 5, 2026",
   "noticia": "Hukporti didn't return to Monday's preseason game against the Knicks due to an Achilles injury and will undergo an MRI on Tuesday, Adam Aaronson of PhillyVoice.com reports. He didn't score (0-1 FG, 0-1 3Pt) and recorded one assist in five minutes before exiting."
- },
- {
-  "jugador": "Pelle Larsson",
-  "donde": [
-   "PENISLOVER"
-  ],
-  "equipo": "MIA",
-  "url": "https://www.rotowire.com/basketball/player/pelle-larsson-6013",
-  "estado": "No aparece en el parte",
-  "titular": "Questionable to play Monday",
-  "fecha": "December 13, 2026",
-  "noticia": "Larsson (ankle) is questionable for Monday's game against the Bulls."
  },
  {
   "jugador": "Jalen Duren",
