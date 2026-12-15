@@ -7,9 +7,9 @@
   "equipo": "LAL",
   "url": "https://www.rotowire.com/basketball/player/luka-doncic-4396",
   "estado": "No aparece en el parte",
-  "titular": "Sits out practice Tuesday",
-  "fecha": "December 8, 2026",
-  "noticia": "Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports."
+  "titular": "Won't play Thursday",
+  "fecha": "December 9, 2026",
+  "noticia": "Doncic (calf) has been ruled out for Thursday's game against the Jazz."
  },
  {
   "jugador": "Jaylen Brown",
@@ -19,9 +19,9 @@
   "equipo": "PHI",
   "url": "https://www.rotowire.com/basketball/player/jaylen-brown-3894",
   "estado": "No aparece en el parte",
-  "titular": "Ruled out for Saturday",
-  "fecha": "December 11, 2026",
-  "noticia": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports."
+  "titular": "Remains out Monday",
+  "fecha": "December 13, 2026",
+  "noticia": "Brown (hamstring) is listed as out for Monday's game versus Orlando."
  },
  {
   "jugador": "Jrue Holiday",
@@ -36,16 +36,28 @@
   "noticia": "Holiday (shoulder) is out for Thursday's game in Dallas."
  },
  {
-  "jugador": "Quenton Jackson",
+  "jugador": "Keldon Johnson",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "SAS",
+  "url": "https://www.rotowire.com/basketball/player/keldon-johnson-4782",
+  "estado": "No aparece en el parte",
+  "titular": "Won't return vs. Memphis",
+  "fecha": "December 8, 2026",
+  "noticia": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes."
+ },
+ {
+  "jugador": "Ben Sheppard",
   "donde": [
    "Mercado"
   ],
   "equipo": "IND",
-  "url": "https://www.rotowire.com/basketball/player/quenton-jackson-5755",
+  "url": "https://www.rotowire.com/basketball/player/ben-sheppard-6033",
   "estado": "No aparece en el parte",
-  "titular": "Doesn't return Wednesday",
-  "fecha": "December 3, 2026",
-  "noticia": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes."
+  "titular": "Will undergo surgery",
+  "fecha": "October 26, 2026",
+  "noticia": "Sheppard is scheduled for surgery to repair a torn meniscus in his left knee Wednesday, Dustin Dopirak of The Indianapolis Star reports."
  },
  {
   "jugador": "Collin Murray-Boyles",
@@ -55,21 +67,9 @@
   "equipo": "TOR",
   "url": "https://www.rotowire.com/basketball/player/collin-murray-boyles-6585",
   "estado": "No aparece en el parte",
-  "titular": "Battling bruised shin",
-  "fecha": "December 12, 2026",
-  "noticia": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports."
- },
- {
-  "jugador": "Richie Saunders",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "MEM",
-  "url": "https://www.rotowire.com/basketball/player/richie-saunders-7000",
-  "estado": "No aparece en el parte",
-  "titular": "Heading to G League",
-  "fecha": "October 25, 2026",
-  "noticia": "Saunders (knee) will begin his professional career with the G League's Memphis Hustle, per RealGM."
+  "titular": "Questionable for Monday's contest",
+  "fecha": "December 14, 2026",
+  "noticia": "Murray-Boyles is questionable for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports."
  },
  {
   "jugador": "Neemias Queta",
@@ -79,9 +79,9 @@
   "equipo": "BOS",
   "url": "https://www.rotowire.com/basketball/player/neemias-queta-5333",
   "estado": "No aparece en el parte",
-  "titular": "Questionable for Sunday",
-  "fecha": "December 12, 2026",
-  "noticia": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports."
+  "titular": "Won't play versus Brooklyn",
+  "fecha": "December 13, 2026",
+  "noticia": "Queta (rest) is listed as out for Sunday's game versus the Nets."
  },
  {
   "jugador": "Paul Reed",
@@ -91,9 +91,21 @@
   "equipo": "DET",
   "url": "https://www.rotowire.com/basketball/player/paul-reed-5124",
   "estado": "No aparece en el parte",
-  "titular": "Won't play Thursday",
-  "fecha": "December 9, 2026",
-  "noticia": "Reed (ankle) has been ruled out for Thursday's game against the 76ers."
+  "titular": "Remaining out Sunday",
+  "fecha": "December 12, 2026",
+  "noticia": "Reed (ankle) has been ruled out for Sunday's game against the Pacers."
+ },
+ {
+  "jugador": "Khaman Maluach",
+  "donde": [
+   "Antony Jordan"
+  ],
+  "equipo": "PHX",
+  "url": "https://www.rotowire.com/basketball/player/khaman-maluach-6542",
+  "estado": "No aparece en el parte",
+  "titular": "Perfect from field in loss",
+  "fecha": "December 7, 2026",
+  "noticia": "Maluach produced 10 points (4-4 FG, 2-3 FT), seven rebounds and three assists across 25 minutes during Sunday's 121-110 loss to the Rockets."
  },
  {
   "jugador": "Donte DiVincenzo",
@@ -120,29 +132,40 @@
   "noticia": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando."
  },
  {
+  "jugador": "Dominick Barlow",
+  "donde": [
+   "Celtics"
+  ],
+  "equipo": "PHI",
+  "url": "https://www.rotowire.com/basketball/player/dominick-barlow-5670",
+  "estado": "No aparece en el parte",
+  "titular": "Available to suit up Monday",
+  "fecha": "December 14, 2026",
+  "noticia": "Barlow (knee) is listed as available for Monday's game versus Orlando."
+ },
+ {
   "jugador": "Luguentz Dort",
   "donde": [
-   "Rueda",
-   "Galo State Warriors"
+   "Rueda"
   ],
   "equipo": "ATL",
   "url": "https://www.rotowire.com/basketball/player/luguentz-dort-4808",
   "estado": "No aparece en el parte",
-  "titular": "Won't return Friday",
-  "fecha": "December 4, 2026",
-  "noticia": "Dort (shoulder) won't return to Friday's game against the 76ers."
+  "titular": "Iffy for Monday",
+  "fecha": "December 13, 2026",
+  "noticia": "Dort (shoulder) is listed as questionable for Monday's game against the Suns."
  },
  {
-  "jugador": "Norman Powell",
+  "jugador": "Kyshawn George",
   "donde": [
    "Rueda"
   ],
-  "equipo": "CHI",
-  "url": "https://www.rotowire.com/basketball/player/norman-powell-3726",
+  "equipo": "WAS",
+  "url": "https://www.rotowire.com/basketball/player/kyshawn-george-6269",
   "estado": "No aparece en el parte",
-  "titular": "Drops 14 points in return",
-  "fecha": "December 11, 2026",
-  "noticia": "Powell contributed 14 points (6-13 FG, 1-4 3Pt, 1-1 FT), one rebound and two assists over 26 minutes during Thursday's 106-101 win over the Magic."
+  "titular": "Questionable for Monday",
+  "fecha": "December 13, 2026",
+  "noticia": "George (wrist) is listed as questionable for Monday's game against the Celtics."
  },
  {
   "jugador": "Dylan Harper",
@@ -152,9 +175,9 @@
   "equipo": "SAS",
   "url": "https://www.rotowire.com/basketball/player/dylan-harper-6549",
   "estado": "No aparece en el parte",
-  "titular": "Clunky performance Friday",
-  "fecha": "December 12, 2026",
-  "noticia": "Harper supplied 11 points (5-14 FG, 0-3 3Pt, 1-1 FT), four rebounds, seven assists and one steal across 32 minutes during Friday's 94-84 loss to the Celtics."
+  "titular": "Not playing Sunday",
+  "fecha": "December 13, 2026",
+  "noticia": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports."
  },
  {
   "jugador": "Payton Pritchard",
@@ -164,9 +187,9 @@
   "equipo": "BOS",
   "url": "https://www.rotowire.com/basketball/player/payton-pritchard-5131",
   "estado": "No aparece en el parte",
-  "titular": "Cools off in victory Friday",
-  "fecha": "December 12, 2026",
-  "noticia": "Pritchard ended Friday's 94-84 victory over the Spurs with seven points (3-13 FG, 1-7 3Pt), one rebound, two assists, one block and one steal across 27 minutes."
+  "titular": "Ruled out against Nets",
+  "fecha": "December 13, 2026",
+  "noticia": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn."
  },
  {
   "jugador": "Terrence Shannon Jr.",
@@ -219,9 +242,9 @@
   "equipo": "MIN",
   "url": "https://www.rotowire.com/basketball/player/jaylen-clark-5972",
   "estado": "No aparece en el parte",
-  "titular": "Questionable for Saturday",
-  "fecha": "December 11, 2026",
-  "noticia": "Clark (hamstring) is listed as questionable for Saturday's game against the Suns, Dane Moore of 'The Dane Moore NBA Podcast' reports."
+  "titular": "Iffy for Monday",
+  "fecha": "December 13, 2026",
+  "noticia": "Clark (hamstring) is listed as questionable for Monday's game against the Jazz."
  },
  {
   "jugador": "Ariel Hukporti",
@@ -243,9 +266,9 @@
   "equipo": "MIA",
   "url": "https://www.rotowire.com/basketball/player/pelle-larsson-6013",
   "estado": "No aparece en el parte",
-  "titular": "Ruled out against Knicks",
-  "fecha": "December 12, 2026",
-  "noticia": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks."
+  "titular": "Questionable to play Monday",
+  "fecha": "December 13, 2026",
+  "noticia": "Larsson (ankle) is questionable for Monday's game against the Bulls."
  },
  {
   "jugador": "Jalen Duren",
@@ -255,9 +278,9 @@
   "equipo": "DET",
   "url": "https://www.rotowire.com/basketball/player/jalen-duren-5703",
   "estado": "No aparece en el parte",
-  "titular": "Cleared for on-court activity",
-  "fecha": "December 11, 2026",
-  "noticia": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports."
+  "titular": "Doubtful for Monday's matchup",
+  "fecha": "December 14, 2026",
+  "noticia": "Duren (hamstring/ankle) is doubtful for Monday's game against the Nets."
  },
  {
   "jugador": "Moritz Wagner",
