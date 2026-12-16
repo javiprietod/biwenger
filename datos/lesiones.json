@@ -1,17 +1,5 @@
 [
  {
-  "jugador": "Trey Murphy",
-  "donde": [
-   "Mi equipo"
-  ],
-  "equipo": "BKN",
-  "url": "https://www.rotowire.com/basketball/player/trey-murphy-5401",
-  "estado": "No aparece en el parte",
-  "titular": "Out Monday",
-  "fecha": "December 14, 2026",
-  "noticia": "Murphy (knees) has been ruled out for Monday's game against the Pistons."
- },
- {
   "jugador": "Luka Doncic",
   "donde": [
    "Mi equipo"
@@ -24,16 +12,28 @@
   "noticia": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports."
  },
  {
-  "jugador": "Toumani Camara",
+  "jugador": "Kristaps Porzingis",
   "donde": [
-   "Mi equipo"
+   "Mercado"
   ],
-  "equipo": "POR",
-  "url": "https://www.rotowire.com/basketball/player/toumani-camara-5987",
+  "equipo": "GSW",
+  "url": "https://www.rotowire.com/basketball/player/kristaps-porzingis-3669",
   "estado": "No aparece en el parte",
-  "titular": "Scores 20 points Saturday",
-  "fecha": "December 13, 2026",
-  "noticia": "Camara finished with 20 points (8-20 FG, 4-11 3Pt), four rebounds, two assists, one block and two steals over 37 minutes during Saturday's 121-114 loss to the Hawks."
+  "titular": "Warriors withholding payments",
+  "fecha": "November 4, 2026",
+  "noticia": "The Warriors have stopped issuing salary payments to Porzingis (illness), who remains away from the team and is considering retirement, Anthony Slater and Shams Charania of ESPN reported Wednesday."
+ },
+ {
+  "jugador": "Ben Simmons",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "SAC",
+  "url": "https://www.rotowire.com/basketball/player/ben-simmons-3849",
+  "estado": "No aparece en el parte",
+  "titular": "Suffers torn Achilles",
+  "fecha": "October 18, 2026",
+  "noticia": "Simmons suffered a season-ending right Achilles tear during practice Sunday, Shams Charania of ESPN reports."
  },
  {
   "jugador": "Jonathan Isaac",
@@ -46,18 +46,6 @@
   "titular": "Won't play Sunday",
   "fecha": "December 5, 2026",
   "noticia": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers."
- },
- {
-  "jugador": "Keldon Johnson",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "SAS",
-  "url": "https://www.rotowire.com/basketball/player/keldon-johnson-4782",
-  "estado": "No aparece en el parte",
-  "titular": "Won't return vs. Memphis",
-  "fecha": "December 8, 2026",
-  "noticia": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes."
  },
  {
   "jugador": "Anthony Edwards",
@@ -84,16 +72,28 @@
   "noticia": "Head coach Micah Nori said that Krejci suffered a left leg fracture during Wednesday's 132-119 win over the Suns, Brett Siegel of ClutchPoints.com reports."
  },
  {
-  "jugador": "Ben Sheppard",
+  "jugador": "Mohamed Diawara",
   "donde": [
    "Mercado"
   ],
-  "equipo": "IND",
-  "url": "https://www.rotowire.com/basketball/player/ben-sheppard-6033",
+  "equipo": "NYK",
+  "url": "https://www.rotowire.com/basketball/player/mohamed-diawara-6634",
   "estado": "No aparece en el parte",
-  "titular": "Will undergo surgery",
-  "fecha": "October 26, 2026",
-  "noticia": "Sheppard is scheduled for surgery to repair a torn meniscus in his left knee Wednesday, Dustin Dopirak of The Indianapolis Star reports."
+  "titular": "Ruled out Monday",
+  "fecha": "December 14, 2026",
+  "noticia": "Diawara won't return to Monday's game against the Rockets due to a left calf injury. He ends the night with zero points (0-3 FG, 0-3 3Pt) and two rebounds in eight minutes."
+ },
+ {
+  "jugador": "Noah Penda",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "ORL",
+  "url": "https://www.rotowire.com/basketball/player/noah-penda-6577",
+  "estado": "No aparece en el parte",
+  "titular": "Remaining out for Sunday",
+  "fecha": "December 5, 2026",
+  "noticia": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland."
  },
  {
   "jugador": "Caleb Wilson",
@@ -118,6 +118,18 @@
   "titular": "Ruled out Monday",
   "fecha": "December 14, 2026",
   "noticia": "Reed (ankle) has been ruled out for Monday's game against the Nets."
+ },
+ {
+  "jugador": "Alex Sarr",
+  "donde": [
+   "Antony Jordan"
+  ],
+  "equipo": "WAS",
+  "url": "https://www.rotowire.com/basketball/player/alex-sarr-6240",
+  "estado": "No aparece en el parte",
+  "titular": "Drains three triples in loss",
+  "fecha": "December 14, 2026",
+  "noticia": "Sarr registered 17 points (7-11 FG, 3-6 3Pt), four rebounds, two assists and two blocks across 31 minutes during Monday's 134-103 loss to the Celtics."
  },
  {
   "jugador": "Donte DiVincenzo",
@@ -283,6 +295,18 @@
   "noticia": "Duren (hamstring/ankle) is listed as out for Monday's game versus Brooklyn."
  },
  {
+  "jugador": "Nate Ament",
+  "donde": [
+   "Vamosnomejodas"
+  ],
+  "equipo": "MIL",
+  "url": "https://www.rotowire.com/basketball/player/nate-ament-6965",
+  "estado": "No aparece en el parte",
+  "titular": "Logs 19 points in starting role",
+  "fecha": "December 15, 2026",
+  "noticia": "Ament finished with 19 points (6-13 FG, 3-4 3Pt, 4-4 FT), four rebounds and one steal across 32 minutes during Monday's 119-104 loss to the Mavericks."
+ },
+ {
   "jugador": "Moritz Wagner",
   "donde": [
    "Impredictables"
@@ -317,6 +341,18 @@
   "titular": "Out four weeks with calf strain",
   "fecha": "November 17, 2026",
   "noticia": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network."
+ },
+ {
+  "jugador": "Day'Ron Sharpe",
+  "donde": [
+   "Impredictables"
+  ],
+  "equipo": "BKN",
+  "url": "https://www.rotowire.com/basketball/player/dayron-sharpe-5418",
+  "estado": "No aparece en el parte",
+  "titular": "Just misses double-double Sunday",
+  "fecha": "December 13, 2026",
+  "noticia": "Sharpe notched 13 points (6-9 FG, 1-1 3Pt), nine rebounds, one assist, one block and two steals over 27 minutes during Sunday's 115-105 loss to the Celtics."
  },
  {
   "jugador": "Ty Jerome",
