@@ -1,5 +1,36 @@
 [
  {
+  "jugador": "Trey Murphy",
+  "donde": [
+   "Mi equipo"
+  ],
+  "equipo": "BKN",
+  "url": "https://www.rotowire.com/basketball/player/trey-murphy-5401",
+  "estado": "No aparece en el parte",
+  "titular": "Leads Brooklyn in scoring",
+  "fecha": "December 21, 2026",
+  "noticia": "Murphy contributed 22 points (6-9 FG, 5-8 3Pt, 5-6 FT), two assists and two steals over 33 minutes during Sunday's 105-102 win over Washington."
+ },
+ {
+  "jugador": "Mikel Brown Jr.",
+  "donde": [
+   "Mi equipo"
+  ],
+  "error": "no encontrado en RotoWire"
+ },
+ {
+  "jugador": "Jonathan Isaac",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "ORL",
+  "url": "https://www.rotowire.com/basketball/player/jonathan-isaac-4103",
+  "estado": "No aparece en el parte",
+  "titular": "Won't play Sunday",
+  "fecha": "December 5, 2026",
+  "noticia": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers."
+ },
+ {
   "jugador": "Miles McBride",
   "donde": [
    "Mercado"
@@ -12,52 +43,28 @@
   "noticia": "McBride (groin) has been ruled out for Friday's game against the Wizards."
  },
  {
-  "jugador": "Scottie Barnes",
+  "jugador": "Gregory Jackson II",
   "donde": [
    "Mercado"
   ],
-  "equipo": "TOR",
-  "url": "https://www.rotowire.com/basketball/player/scottie-barnes-5390",
+  "equipo": "MEM",
+  "url": "https://www.rotowire.com/basketball/player/gg-jackson-5946",
   "estado": "No aparece en el parte",
-  "titular": "Ruled out for Sunday",
-  "fecha": "December 19, 2026",
-  "noticia": "Barnes (knee) is out for Sunday's tilt with the Rockets."
+  "titular": "Undergoing foot surgery",
+  "fecha": "November 16, 2026",
+  "noticia": "Jackson will undergo surgery to repair the broken fifth metatarsal in his left foot and is set to miss significant time."
  },
  {
-  "jugador": "Josh Green",
+  "jugador": "Henri Veesaar",
   "donde": [
    "Mercado"
   ],
-  "equipo": "UTA",
-  "url": "https://www.rotowire.com/basketball/player/josh-green-5192",
+  "equipo": "ATL",
+  "url": "https://www.rotowire.com/basketball/player/henri-veesaar-6991",
   "estado": "No aparece en el parte",
-  "titular": "Not playing Thursday",
-  "fecha": "December 2, 2026",
-  "noticia": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers."
- },
- {
-  "jugador": "Jalen Williams",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "OKC",
-  "url": "https://www.rotowire.com/basketball/player/jalen-williams-5687",
-  "estado": "No aparece en el parte",
-  "titular": "Set for lengthy absence",
-  "fecha": "October 26, 2026",
-  "noticia": "Williams has been diagnosed with a dislocated left ankle and fractured fibula, which will require surgery, Shams Charania of ESPN reports."
- },
- {
-  "jugador": "Thomas Sorber",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "OKC",
-  "url": "https://www.rotowire.com/basketball/player/thomas-sorber-6544",
-  "estado": "No aparece en el parte",
-  "titular": "Remains without timetable",
-  "fecha": "November 12, 2026",
-  "noticia": "Sorber (knee) has been ruled out for Friday's game against the Clippers."
+  "titular": "Scores 20 points with full line",
+  "fecha": "July 13, 2026",
+  "noticia": "Veesaar recorded 20 points (7-12 FG, 4-6 3Pt, 1-2 FT), four rebounds, three assists, one steal and one block over 23 minutes during Monday's 102-90 Las Vegas Summer League win over the Celtics."
  },
  {
   "jugador": "Neemias Queta",
@@ -79,9 +86,9 @@
   "equipo": "LAC",
   "url": "https://www.rotowire.com/basketball/player/isaiah-jackson-5403",
   "estado": "No aparece en el parte",
-  "titular": "Good to go",
+  "titular": "Won't return Sunday",
   "fecha": "December 20, 2026",
-  "noticia": "Jackson (head) is available for Sunday's game against the Pacers."
+  "noticia": "Jackson will not return to Sunday's game against the Pacers due to an illness, Tomer Azarly of ClutchPoints.com reports."
  },
  {
   "jugador": "Donte DiVincenzo",
@@ -96,16 +103,23 @@
   "noticia": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday."
  },
  {
-  "jugador": "Dominick Barlow",
+  "jugador": "TJ McConnell",
   "donde": [
    "Celtics"
   ],
-  "equipo": "PHI",
-  "url": "https://www.rotowire.com/basketball/player/dominick-barlow-5670",
+  "error": "no encontrado en RotoWire"
+ },
+ {
+  "jugador": "Jaylen Wells",
+  "donde": [
+   "Rueda"
+  ],
+  "equipo": "MEM",
+  "url": "https://www.rotowire.com/basketball/player/jaylen-wells-6305",
   "estado": "No aparece en el parte",
-  "titular": "Doesn't practice Sunday",
-  "fecha": "December 20, 2026",
-  "noticia": "Barlow (illness) didn't practice Sunday, Adam Aaronson of PhillyVoice.com reports."
+  "titular": "Doubtful to return",
+  "fecha": "December 21, 2026",
+  "noticia": "Wells is doubtful to return to Monday's game in New Orleans due to a neck injury."
  },
  {
   "jugador": "Landry Shamet",
@@ -120,35 +134,28 @@
   "noticia": "Shamet won't play Friday against the Wizards due to a right calf injury."
  },
  {
-  "jugador": "Trendon Watford",
-  "donde": [
-   "Galo State Warriors"
-  ],
-  "equipo": "NOP",
-  "url": "https://www.rotowire.com/basketball/player/trendon-watford-5358",
-  "estado": "No aparece en el parte",
-  "titular": "Questionable for Sunday",
-  "fecha": "December 19, 2026",
-  "noticia": "Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain."
- },
- {
-  "jugador": "Terrence Shannon Jr.",
+  "jugador": "Scottie Barnes",
   "donde": [
    "latengocomowemby"
   ],
-  "error": "no encontrado en RotoWire"
+  "equipo": "TOR",
+  "url": "https://www.rotowire.com/basketball/player/scottie-barnes-5390",
+  "estado": "No aparece en el parte",
+  "titular": "Ruled out for Sunday",
+  "fecha": "December 19, 2026",
+  "noticia": "Barnes (knee) is out for Sunday's tilt with the Rockets."
  },
  {
-  "jugador": "Cameron Boozer",
+  "jugador": "Darius Garland",
   "donde": [
    "latengocomowemby"
   ],
-  "equipo": "MEM",
-  "url": "https://www.rotowire.com/basketball/player/cameron-boozer-6923",
+  "equipo": "LAC",
+  "url": "https://www.rotowire.com/basketball/player/darius-garland-4749",
   "estado": "No aparece en el parte",
-  "titular": "Doubtful for Sunday",
-  "fecha": "December 19, 2026",
-  "noticia": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns."
+  "titular": "Season-high 13 assists",
+  "fecha": "December 21, 2026",
+  "noticia": "Garland accumulated 18 points (8-21 FG, 1-7 3Pt, 1-1 FT), three rebounds and 13 assists over 37 minutes during Sunday's 132-124 loss to the Pacers."
  },
  {
   "jugador": "Nah'Shon Hyland",
@@ -156,18 +163,6 @@
    "Shaquille O'Meal"
   ],
   "error": "no encontrado en RotoWire"
- },
- {
-  "jugador": "Matisse Thybulle",
-  "donde": [
-   "Shaquille O'Meal"
-  ],
-  "equipo": "LAL",
-  "url": "https://www.rotowire.com/basketball/player/matisse-thybulle-4802",
-  "estado": "No aparece en el parte",
-  "titular": "Not playing Saturday",
-  "fecha": "December 19, 2026",
-  "noticia": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports."
  },
  {
   "jugador": "Jalen Smith",
@@ -189,9 +184,9 @@
   "equipo": "SAC",
   "url": "https://www.rotowire.com/basketball/player/keegan-murray-5699",
   "estado": "No aparece en el parte",
-  "titular": "Won't play versus Pelicans",
-  "fecha": "December 17, 2026",
-  "noticia": "Murray (ankle) is listed as out for Friday's game against New Orleans."
+  "titular": "Remaining out Sunday",
+  "fecha": "December 19, 2026",
+  "noticia": "Murray (ankle) has been ruled out for Sunday's game against the Heat."
  },
  {
   "jugador": "Jimmy Butler",
@@ -204,18 +199,6 @@
   "titular": "Targeting January-to-February return",
   "fecha": "October 16, 2026",
   "noticia": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports."
- },
- {
-  "jugador": "Andrew Wiggins",
-  "donde": [
-   "PENISLOVER"
-  ],
-  "equipo": "MIA",
-  "url": "https://www.rotowire.com/basketball/player/andrew-wiggins-3571",
-  "estado": "No aparece en el parte",
-  "titular": "Good to go Sunday",
-  "fecha": "December 20, 2026",
-  "noticia": "Wiggins (personal) is available for Sunday's game against the Kings."
  },
  {
   "jugador": "Ben Simmons",
@@ -261,9 +244,9 @@
   "equipo": "DET",
   "url": "https://www.rotowire.com/basketball/player/jalen-duren-5703",
   "estado": "No aparece en el parte",
-  "titular": "Questionable for Sunday",
-  "fecha": "December 19, 2026",
-  "noticia": "Duren (hamstring) is questionable for Sunday's game in Boston."
+  "titular": "Ruled out Sunday",
+  "fecha": "December 20, 2026",
+  "noticia": "Duren (hamstring) has been ruled out for Sunday's game against the Celtics."
  },
  {
   "jugador": "Rayan Rupert",
@@ -273,21 +256,9 @@
   "equipo": "PHI",
   "url": "https://www.rotowire.com/basketball/player/rayan-rupert-5936",
   "estado": "No aparece en el parte",
-  "titular": "Adds 10 points in blowout loss",
-  "fecha": "November 29, 2026",
-  "noticia": "Rupert chipped in 10 points (4-9 FG, 1-5 3Pt, 1-2 FT), seven rebounds, one assist and one steal over 27 minutes during Saturday's 131-93 loss to the Rockets."
- },
- {
-  "jugador": "Nate Ament",
-  "donde": [
-   "Vamosnomejodas"
-  ],
-  "equipo": "MIL",
-  "url": "https://www.rotowire.com/basketball/player/nate-ament-6965",
-  "estado": "No aparece en el parte",
-  "titular": "Questionable for Sunday",
-  "fecha": "December 19, 2026",
-  "noticia": "Ament (back) is questionable for Sunday's game against Golden State."
+  "titular": "Not expected to play Monday",
+  "fecha": "December 20, 2026",
+  "noticia": "Rupert (personal) is listed as doubtful for Monday's game versus Charlotte."
  },
  {
   "jugador": "Bradley Beal",
@@ -333,9 +304,33 @@
   "equipo": "OKC",
   "url": "https://www.rotowire.com/basketball/player/alex-caruso-3952",
   "estado": "No aparece en el parte",
-  "titular": "Ruled out for Friday",
-  "fecha": "December 17, 2026",
-  "noticia": "Caruso (ankle) won't play in Friday's game against the Hornets."
+  "titular": "Won't play Sunday",
+  "fecha": "December 19, 2026",
+  "noticia": "Caruso (ankle) is out for Sunday's game in Atlanta."
+ },
+ {
+  "jugador": "Day'Ron Sharpe",
+  "donde": [
+   "Impredictables"
+  ],
+  "equipo": "BKN",
+  "url": "https://www.rotowire.com/basketball/player/dayron-sharpe-5418",
+  "estado": "No aparece en el parte",
+  "titular": "Unlikely to play Monday",
+  "fecha": "December 21, 2026",
+  "noticia": "Sharpe is listed as doubtful for Monday's game against Portland due to a right hip impingement."
+ },
+ {
+  "jugador": "Ja Morant",
+  "donde": [
+   "Impredictables"
+  ],
+  "equipo": "POR",
+  "url": "https://www.rotowire.com/basketball/player/ja-morant-4761",
+  "estado": "No aparece en el parte",
+  "titular": "Questionable to return",
+  "fecha": "December 21, 2026",
+  "noticia": "Morant is questionable to return to Monday's game in Brooklyn due to a nose contusion."
  },
  {
   "jugador": "Collin Gillespie",
@@ -345,9 +340,9 @@
   "equipo": "PHX",
   "url": "https://www.rotowire.com/basketball/player/collin-gillespie-5732",
   "estado": "No aparece en el parte",
-  "titular": "Out for Friday",
-  "fecha": "December 17, 2026",
-  "noticia": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks."
+  "titular": "Doubtful Monday",
+  "fecha": "December 21, 2026",
+  "noticia": "Gillespie (ankle) is listed as doubtful for Monday's game at Minnesota."
  },
  {
   "jugador": "Jaime Jaquez Jr.",
