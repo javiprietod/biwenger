@@ -7,9 +7,9 @@
   "equipo": "LAL",
   "url": "https://www.rotowire.com/basketball/player/luka-doncic-4396",
   "estado": "No aparece en el parte",
-  "titular": "Exits with quad injury Wednesday",
+  "titular": "May have averted major injury",
   "fecha": "December 23, 2026",
-  "noticia": "Doncic exited Wednesday's game against the Nuggets with a right quad contusion and will not return, Dave McMenamin of ESPN.com."
+  "noticia": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury."
  },
  {
   "jugador": "Jonathan Isaac",
@@ -48,6 +48,18 @@
   "noticia": "Head coach Micah Nori said that Krejci suffered a left leg fracture during Wednesday's 132-119 win over the Suns, Brett Siegel of ClutchPoints.com reports."
  },
  {
+  "jugador": "Gregory Jackson II",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "MEM",
+  "url": "https://www.rotowire.com/basketball/player/gg-jackson-5946",
+  "estado": "No aparece en el parte",
+  "titular": "Undergoing foot surgery",
+  "fecha": "November 16, 2026",
+  "noticia": "Jackson will undergo surgery to repair the broken fifth metatarsal in his left foot and is set to miss significant time."
+ },
+ {
   "jugador": "Tarik Biberovic",
   "donde": [
    "Mercado"
@@ -58,18 +70,6 @@
   "titular": "Questionable Wednesday",
   "fecha": "December 23, 2026",
   "noticia": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings."
- },
- {
-  "jugador": "Ben Sheppard",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "IND",
-  "url": "https://www.rotowire.com/basketball/player/ben-sheppard-6033",
-  "estado": "No aparece en el parte",
-  "titular": "Will undergo surgery",
-  "fecha": "October 26, 2026",
-  "noticia": "Sheppard is scheduled for surgery to repair a torn meniscus in his left knee Wednesday, Dustin Dopirak of The Indianapolis Star reports."
  },
  {
   "jugador": "Jett Howard",
@@ -84,16 +84,28 @@
   "noticia": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors."
  },
  {
-  "jugador": "Noa Essengue",
+  "jugador": "Quinten Post",
   "donde": [
    "Mercado"
   ],
-  "equipo": "CHI",
-  "url": "https://www.rotowire.com/basketball/player/noa-essengue-6586",
+  "equipo": "MEM",
+  "url": "https://www.rotowire.com/basketball/player/quinten-post-6299",
   "estado": "No aparece en el parte",
-  "titular": "Downgraded to doubtful",
-  "fecha": "December 23, 2026",
-  "noticia": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat."
+  "titular": "Out Monday",
+  "fecha": "December 21, 2026",
+  "noticia": "Post (ankle) has been ruled out for Monday's game against New Orleans."
+ },
+ {
+  "jugador": "Darryn Peterson",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "UTA",
+  "url": "https://www.rotowire.com/basketball/player/darryn-peterson-6924",
+  "estado": "No aparece en el parte",
+  "titular": "Won't return Monday",
+  "fecha": "December 14, 2026",
+  "noticia": "Peterson has been ruled out for the remainder of Monday's game against Minnesota due to a right adductor injury. He'll end with one point (0-1 FG, 0-1 3Pt, 1-2 FT), one rebound, two assists, one steal and one block in 10 minutes."
  },
  {
   "jugador": "Izaiyah Nelson",
@@ -139,9 +151,9 @@
   "equipo": "MIN",
   "url": "https://www.rotowire.com/basketball/player/donte-divincenzo-4439",
   "estado": "No aparece en el parte",
-  "titular": "Finishes G League practice",
-  "fecha": "December 7, 2026",
-  "noticia": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday."
+  "titular": "Set for season debut Christmas Day",
+  "fecha": "December 24, 2026",
+  "noticia": "DiVincenzo (Achilles) will make his season debut Friday against Oklahoma City, Shams Charania and Dave McMenamin of ESPN report."
  },
  {
   "jugador": "Zion Williamson",
@@ -168,18 +180,6 @@
   "noticia": "White (shoulder) returned to Wednesday's game against the Magic with 7:14 remaining in the second quarter, per the broadcast."
  },
  {
-  "jugador": "Moussa Diabate",
-  "donde": [
-   "Celtics"
-  ],
-  "equipo": "CHA",
-  "url": "https://www.rotowire.com/basketball/player/moussa-diabate-5708",
-  "estado": "No aparece en el parte",
-  "titular": "Grabs nine rebounds in OT loss",
-  "fecha": "December 19, 2026",
-  "noticia": "Diabate had five points (2-5 FG, 1-2 FT), nine rebounds, four assists and three blocks over 36 minutes during Saturday's 119-108 overtime loss to the Trail Blazers."
- },
- {
   "jugador": "Landry Shamet",
   "donde": [
    "Galo State Warriors"
@@ -187,9 +187,9 @@
   "equipo": "NYK",
   "url": "https://www.rotowire.com/basketball/player/landry-shamet-4414",
   "estado": "No aparece en el parte",
-  "titular": "Out for Monday",
-  "fecha": "December 20, 2026",
-  "noticia": "Shamet (calf) is out for Monday's game against the Cavaliers."
+  "titular": "Remains sidelined Wednesday",
+  "fecha": "December 22, 2026",
+  "noticia": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz."
  },
  {
   "jugador": "Scottie Barnes",
@@ -207,6 +207,13 @@
   "jugador": "Terrence Shannon Jr.",
   "donde": [
    "latengocomowemby"
+  ],
+  "error": "no encontrado en RotoWire"
+ },
+ {
+  "jugador": "Nah'Shon Hyland",
+  "donde": [
+   "Shaquille O'Meal"
   ],
   "error": "no encontrado en RotoWire"
  },
@@ -235,6 +242,18 @@
   "noticia": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas."
  },
  {
+  "jugador": "Jonathan Kuminga",
+  "donde": [
+   "Dolla"
+  ],
+  "equipo": "MIN",
+  "url": "https://www.rotowire.com/basketball/player/jonathan-kuminga-5287",
+  "estado": "No aparece en el parte",
+  "titular": "Hits for 23 points in victory",
+  "fecha": "December 24, 2026",
+  "noticia": "Kuminga totaled 23 points (9-14 FG, 2-4 3Pt, 3-5 FT), eight rebounds, two assists and two steals in 37 minutes during Wednesday's 104-96 win over the Bucks."
+ },
+ {
   "jugador": "Keegan Murray",
   "donde": [
    "Dolla"
@@ -257,18 +276,6 @@
   "titular": "Targeting January-to-February return",
   "fecha": "October 16, 2026",
   "noticia": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports."
- },
- {
-  "jugador": "Ben Simmons",
-  "donde": [
-   "PENISLOVER"
-  ],
-  "equipo": "SAC",
-  "url": "https://www.rotowire.com/basketball/player/ben-simmons-3849",
-  "estado": "No aparece en el parte",
-  "titular": "Suffers torn Achilles",
-  "fecha": "October 18, 2026",
-  "noticia": "Simmons suffered a season-ending right Achilles tear during practice Sunday, Shams Charania of ESPN reports."
  },
  {
   "jugador": "Ariel Hukporti",
@@ -365,18 +372,6 @@
   "titular": "Doesn't practice Sunday",
   "fecha": "December 20, 2026",
   "noticia": "Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports."
- },
- {
-  "jugador": "Alex Caruso",
-  "donde": [
-   "Impredictables"
-  ],
-  "equipo": "OKC",
-  "url": "https://www.rotowire.com/basketball/player/alex-caruso-3952",
-  "estado": "No aparece en el parte",
-  "titular": "Set to miss third straight game on Tuesday",
-  "fecha": "December 21, 2026",
-  "noticia": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit."
  },
  {
   "jugador": "Ja Morant",
