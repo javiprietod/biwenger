@@ -24,6 +24,18 @@
   "noticia": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers."
  },
  {
+  "jugador": "Rui Hachimura",
+  "donde": [
+   "Mi equipo"
+  ],
+  "equipo": "DEN",
+  "url": "https://www.rotowire.com/basketball/player/rui-hachimura-4778",
+  "estado": "No aparece en el parte",
+  "titular": "Solid production against former team",
+  "fecha": "December 25, 2026",
+  "noticia": "Hachimura amassed 12 points (5-13 FG, 2-7 3Pt), six rebounds and two steals in 30 minutes during Wednesday's 132-110 win over the Lakers."
+ },
+ {
   "jugador": "Jamison Battle",
   "donde": [
    "Mi equipo"
@@ -31,21 +43,9 @@
   "equipo": "TOR",
   "url": "https://www.rotowire.com/basketball/player/jamison-battle-6323",
   "estado": "No aparece en el parte",
-  "titular": "Questionable with ankle sprain",
+  "titular": "Won't play Wednesday",
   "fecha": "December 23, 2026",
-  "noticia": "Battle (ankle) is questionable to play Wednesday against the Grizzlies, Vivek Jacob of the Raptors' official site reports."
- },
- {
-  "jugador": "Vit Krejci",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "POR",
-  "url": "https://www.rotowire.com/basketball/player/vit-krejci-5233",
-  "estado": "No aparece en el parte",
-  "titular": "Suffers leg fracture",
-  "fecha": "November 4, 2026",
-  "noticia": "Head coach Micah Nori said that Krejci suffered a left leg fracture during Wednesday's 132-119 win over the Suns, Brett Siegel of ClutchPoints.com reports."
+  "noticia": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
  },
  {
   "jugador": "Gregory Jackson II",
@@ -60,30 +60,6 @@
   "noticia": "Jackson will undergo surgery to repair the broken fifth metatarsal in his left foot and is set to miss significant time."
  },
  {
-  "jugador": "Tarik Biberovic",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "DAL",
-  "url": "https://www.rotowire.com/basketball/player/tarik-biberovic-6082",
-  "estado": "No aparece en el parte",
-  "titular": "Questionable Wednesday",
-  "fecha": "December 23, 2026",
-  "noticia": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings."
- },
- {
-  "jugador": "Jett Howard",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "DAL",
-  "url": "https://www.rotowire.com/basketball/player/jett-howard-5914",
-  "estado": "No aparece en el parte",
-  "titular": "Out again Tuesday",
-  "fecha": "December 21, 2026",
-  "noticia": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors."
- },
- {
   "jugador": "Quinten Post",
   "donde": [
    "Mercado"
@@ -91,9 +67,9 @@
   "equipo": "MEM",
   "url": "https://www.rotowire.com/basketball/player/quinten-post-6299",
   "estado": "No aparece en el parte",
-  "titular": "Out Monday",
-  "fecha": "December 21, 2026",
-  "noticia": "Post (ankle) has been ruled out for Monday's game against New Orleans."
+  "titular": "Sidelined for Wednesday",
+  "fecha": "December 22, 2026",
+  "noticia": "Post (ankle) has been ruled out for Wednesday's game against the Raptors."
  },
  {
   "jugador": "Darryn Peterson",
@@ -108,18 +84,6 @@
   "noticia": "Peterson has been ruled out for the remainder of Monday's game against Minnesota due to a right adductor injury. He'll end with one point (0-1 FG, 0-1 3Pt, 1-2 FT), one rebound, two assists, one steal and one block in 10 minutes."
  },
  {
-  "jugador": "Izaiyah Nelson",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "ORL",
-  "url": "https://www.rotowire.com/basketball/player/izaiyah-nelson-7006",
-  "estado": "No aparece en el parte",
-  "titular": "Return date still unknown",
-  "fecha": "December 5, 2026",
-  "noticia": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland."
- },
- {
   "jugador": "Anthony Davis",
   "donde": [
    "Antony Jordan"
@@ -127,9 +91,9 @@
   "equipo": "WAS",
   "url": "https://www.rotowire.com/basketball/player/anthony-davis-3297",
   "estado": "No aparece en el parte",
-  "titular": "Iffy to face Cleveland",
+  "titular": "Ruled out for Wednesday",
   "fecha": "December 23, 2026",
-  "noticia": "Davis (back) is listed as questionable for Wednesday's game against Cleveland."
+  "noticia": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
  },
  {
   "jugador": "Isaiah Jackson",
@@ -139,33 +103,9 @@
   "equipo": "LAC",
   "url": "https://www.rotowire.com/basketball/player/isaiah-jackson-5403",
   "estado": "No aparece en el parte",
-  "titular": "Out Monday",
-  "fecha": "December 21, 2026",
-  "noticia": "Jackson (illness) has been ruled out for Monday's game against Denver."
- },
- {
-  "jugador": "Donte DiVincenzo",
-  "donde": [
-   "Celtics"
-  ],
-  "equipo": "MIN",
-  "url": "https://www.rotowire.com/basketball/player/donte-divincenzo-4439",
-  "estado": "No aparece en el parte",
-  "titular": "Set for season debut Christmas Day",
-  "fecha": "December 24, 2026",
-  "noticia": "DiVincenzo (Achilles) will make his season debut Friday against Oklahoma City, Shams Charania and Dave McMenamin of ESPN report."
- },
- {
-  "jugador": "Zion Williamson",
-  "donde": [
-   "Celtics"
-  ],
-  "equipo": "NOP",
-  "url": "https://www.rotowire.com/basketball/player/zion-williamson-4777",
-  "estado": "No aparece en el parte",
-  "titular": "Logs season-high 40 minutes",
-  "fecha": "December 21, 2026",
-  "noticia": "Williamson closed Sunday's 109-96 loss to the Spurs with 17 points (7-16 FG, 1-1 3Pt, 2-4 FT), four rebounds, three assists, two blocks and one steal in 40 minutes."
+  "titular": "Ruled out for Wednesday",
+  "fecha": "December 22, 2026",
+  "noticia": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
  },
  {
   "jugador": "Coby White",
@@ -175,21 +115,33 @@
   "equipo": "CHA",
   "url": "https://www.rotowire.com/basketball/player/coby-white-4801",
   "estado": "No aparece en el parte",
-  "titular": "Returns Wednesday",
+  "titular": "Won't return Wednesday",
   "fecha": "December 23, 2026",
-  "noticia": "White (shoulder) returned to Wednesday's game against the Magic with 7:14 remaining in the second quarter, per the broadcast."
+  "noticia": "White won't return to Wednesday's game against the Magic due to a left groin injury."
  },
  {
-  "jugador": "Landry Shamet",
+  "jugador": "Kyshawn George",
   "donde": [
-   "Galo State Warriors"
+   "Rueda"
   ],
-  "equipo": "NYK",
-  "url": "https://www.rotowire.com/basketball/player/landry-shamet-4414",
+  "equipo": "WAS",
+  "url": "https://www.rotowire.com/basketball/player/kyshawn-george-6269",
   "estado": "No aparece en el parte",
-  "titular": "Remains sidelined Wednesday",
-  "fecha": "December 22, 2026",
-  "noticia": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz."
+  "titular": "Drops team-high 26 points in loss",
+  "fecha": "December 23, 2026",
+  "noticia": "George compiled 26 points (11-18 FG, 3-6 3Pt, 1-4 FT), two rebounds, five assists and one steal across 35 minutes during Wednesday's 125-112 loss to the Cavaliers."
+ },
+ {
+  "jugador": "Lauri Markkanen",
+  "donde": [
+   "latengocomowemby"
+  ],
+  "equipo": "UTA",
+  "url": "https://www.rotowire.com/basketball/player/lauri-markkanen-4119",
+  "estado": "No aparece en el parte",
+  "titular": "Erupts for 30 points, seven triples",
+  "fecha": "December 24, 2026",
+  "noticia": "Markkanen chipped in 30 points (9-15 FG, 7-12 3Pt, 5-6 FT), five rebounds, one assist, one block and one steal over 40 minutes during Wednesday's 127-114 win over the Knicks."
  },
  {
   "jugador": "Scottie Barnes",
@@ -225,9 +177,9 @@
   "equipo": "CHI",
   "url": "https://www.rotowire.com/basketball/player/jalen-smith-5169",
   "estado": "No aparece en el parte",
-  "titular": "Out for Monday",
-  "fecha": "December 20, 2026",
-  "noticia": "Smith (calf) has been ruled out for Monday's game at Miami."
+  "titular": "Ruled out for Wednesday",
+  "fecha": "December 22, 2026",
+  "noticia": "Smith (left calf strain) is out for Wednesday's game against the Heat."
  },
  {
   "jugador": "Leaky Black",
@@ -249,9 +201,9 @@
   "equipo": "MIN",
   "url": "https://www.rotowire.com/basketball/player/jonathan-kuminga-5287",
   "estado": "No aparece en el parte",
-  "titular": "Hits for 23 points in victory",
+  "titular": "Listed as questionable for Friday",
   "fecha": "December 24, 2026",
-  "noticia": "Kuminga totaled 23 points (9-14 FG, 2-4 3Pt, 3-5 FT), eight rebounds, two assists and two steals in 37 minutes during Wednesday's 104-96 win over the Bucks."
+  "noticia": "Kuminga (right foot/heel injury management) is questionable for Friday's game against the Thunder."
  },
  {
   "jugador": "Keegan Murray",
@@ -278,6 +230,18 @@
   "noticia": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports."
  },
  {
+  "jugador": "Jaylen Clark",
+  "donde": [
+   "PENISLOVER"
+  ],
+  "equipo": "MIN",
+  "url": "https://www.rotowire.com/basketball/player/jaylen-clark-5972",
+  "estado": "No aparece en el parte",
+  "titular": "Starting versus Thunder",
+  "fecha": "December 25, 2026",
+  "noticia": "Clark will start Friday's game versus Oklahoma City."
+ },
+ {
   "jugador": "Ariel Hukporti",
   "donde": [
    "PENISLOVER"
@@ -297,9 +261,9 @@
   "equipo": "ORL",
   "url": "https://www.rotowire.com/basketball/player/jase-richardson-6545",
   "estado": "No aparece en el parte",
-  "titular": "Efficient in limited run",
-  "fecha": "December 15, 2026",
-  "noticia": "Richardson notched four points (2-3 FG) and one steal across four minutes during Monday's 133-101 victory over the 76ers."
+  "titular": "Sidelined with concussion",
+  "fecha": "December 23, 2026",
+  "noticia": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
  },
  {
   "jugador": "Caleb Wilson",
@@ -309,9 +273,9 @@
   "equipo": "CHI",
   "url": "https://www.rotowire.com/basketball/player/caleb-wilson-6926",
   "estado": "No aparece en el parte",
-  "titular": "Doubtful for Wednesday",
-  "fecha": "December 22, 2026",
-  "noticia": "Wilson (right metacarpal fracture) is doubtful for Wednesday's game against the Heat."
+  "titular": "Ruled out Wednesday",
+  "fecha": "December 23, 2026",
+  "noticia": "Wilson (hand) has been ruled out for Wednesday's game against Miami."
  },
  {
   "jugador": "Jalen Duren",
@@ -321,9 +285,9 @@
   "equipo": "DET",
   "url": "https://www.rotowire.com/basketball/player/jalen-duren-5703",
   "estado": "No aparece en el parte",
-  "titular": "Ruled out for Tuesday",
-  "fecha": "December 21, 2026",
-  "noticia": "Duren (hamstring) has been ruled out for Tuesday's game against the Thunder."
+  "titular": "Ruled out for Wednesday",
+  "fecha": "December 23, 2026",
+  "noticia": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks."
  },
  {
   "jugador": "Nate Ament",
@@ -369,21 +333,9 @@
   "equipo": "PHI",
   "url": "https://www.rotowire.com/basketball/player/joel-embiid-3572",
   "estado": "No aparece en el parte",
-  "titular": "Doesn't practice Sunday",
+  "titular": "To be re-evaluated in one week",
   "fecha": "December 20, 2026",
-  "noticia": "Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports."
- },
- {
-  "jugador": "Ja Morant",
-  "donde": [
-   "Impredictables"
-  ],
-  "equipo": "POR",
-  "url": "https://www.rotowire.com/basketball/player/ja-morant-4761",
-  "estado": "No aparece en el parte",
-  "titular": "Not expected to play Wednesday",
-  "fecha": "December 22, 2026",
-  "noticia": "Morant (nose) is doubtful for Wednesday's game against the Celtics."
+  "noticia": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports."
  },
  {
   "jugador": "Collin Gillespie",
@@ -393,9 +345,9 @@
   "equipo": "PHX",
   "url": "https://www.rotowire.com/basketball/player/collin-gillespie-5732",
   "estado": "No aparece en el parte",
-  "titular": "Questionable for Wednesday",
-  "fecha": "December 22, 2026",
-  "noticia": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers."
+  "titular": "Ruled out for Wednesday",
+  "fecha": "December 23, 2026",
+  "noticia": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports."
  },
  {
   "jugador": "Jaime Jaquez Jr.",
