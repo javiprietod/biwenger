@@ -48,6 +48,18 @@
   "noticia": "Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports."
  },
  {
+  "jugador": "Tyler Nickel",
+  "donde": [
+   "Mi equipo"
+  ],
+  "equipo": "NYK",
+  "url": "https://www.rotowire.com/basketball/player/tyler-nickel-7009",
+  "estado": "No aparece en el parte",
+  "titular": "Logs six triples in G League game",
+  "fecha": "December 6, 2026",
+  "noticia": "Nickel contributed 24 points (9-16 FG, 6-11 3Pt, 0-1 FT) and five rebounds across 37 minutes in Friday's 130-107 G League loss to the College Park Skyhawks"
+ },
+ {
   "jugador": "Taurean Prince",
   "donde": [
    "Mercado"
@@ -307,18 +319,6 @@
   "titular": "Absence continuing Saturday",
   "fecha": "December 25, 2026",
   "noticia": "Smith (calf) has been ruled out for Saturday's game against the Pistons."
- },
- {
-  "jugador": "Leaky Black",
-  "donde": [
-   "Shaquille O'Meal"
-  ],
-  "equipo": "SAC",
-  "url": "https://www.rotowire.com/basketball/player/leaky-black-5953",
-  "estado": "No aparece en el parte",
-  "titular": "Won't play Wednesday",
-  "fecha": "December 23, 2026",
-  "noticia": "Black (ankle) is listed as out for Wednesday's game against Dallas."
  },
  {
   "jugador": "Jimmy Butler",
