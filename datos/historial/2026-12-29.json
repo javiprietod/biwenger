@@ -1,0 +1,71 @@
+{
+ "fecha": "2026-12-29",
+ "usuarios": {
+  "13244868": {
+   "nombre": "Antony Jordan",
+   "valor": 44670000.0,
+   "saldo": 5972690.0,
+   "puntos": 2047.0
+  },
+  "10632856": {
+   "nombre": "Celtics",
+   "valor": 51490000.0,
+   "saldo": 4450407.0,
+   "puntos": 1978.0
+  },
+  "10632877": {
+   "nombre": "Rueda",
+   "valor": 46810000.0,
+   "saldo": -44798.0,
+   "puntos": 1934.0
+  },
+  "10632855": {
+   "nombre": "Galo State Warriors",
+   "valor": 55220000.0,
+   "saldo": 390785.0,
+   "puntos": 1890.0
+  },
+  "12226995": {
+   "nombre": "latengocomowemby",
+   "valor": 32720000.0,
+   "saldo": 8507078.0,
+   "puntos": 1761.0
+  },
+  "13241191": {
+   "nombre": "Dolla",
+   "valor": 32010000.0,
+   "saldo": 16576859.0,
+   "puntos": 1722.0
+  },
+  "12222960": {
+   "nombre": "Shaquille O'Meal",
+   "valor": 29740000.0,
+   "saldo": 7989380.0,
+   "puntos": 1716.0
+  },
+  "14492327": {
+   "nombre": "Pritiii69",
+   "valor": 41020000.0,
+   "saldo": -1049502.0,
+   "puntos": 1662.0
+  },
+  "10632952": {
+   "nombre": "PENISLOVER",
+   "valor": 38750000.0,
+   "saldo": 243800.0,
+   "puntos": 1630.0
+  },
+  "10632844": {
+   "nombre": "Vamosnomejodas",
+   "valor": 35750000.0,
+   "saldo": 1806899.0,
+   "puntos": 1595.0
+  },
+  "12222488": {
+   "nombre": "Impredictables",
+   "valor": 28720000.0,
+   "saldo": 312362.0,
+   "puntos": 1428.0
+  }
+ }
+}
