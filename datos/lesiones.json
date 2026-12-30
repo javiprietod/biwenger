@@ -1,17 +1,5 @@
 [
  {
-  "jugador": "Luka Doncic",
-  "donde": [
-   "Mi equipo"
-  ],
-  "equipo": "LAL",
-  "url": "https://www.rotowire.com/basketball/player/luka-doncic-4396",
-  "estado": "No aparece en el parte",
-  "titular": "Sidelined again Sunday",
-  "fecha": "December 27, 2026",
-  "noticia": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
- },
- {
   "jugador": "Jonathan Isaac",
   "donde": [
    "Mi equipo"
@@ -48,16 +36,28 @@
   "noticia": "Nickel contributed 24 points (9-16 FG, 6-11 3Pt, 0-1 FT) and five rebounds across 37 minutes in Friday's 130-107 G League loss to the College Park Skyhawks"
  },
  {
-  "jugador": "Taurean Prince",
+  "jugador": "Kyrie Irving",
   "donde": [
    "Mercado"
   ],
-  "equipo": "DET",
-  "url": "https://www.rotowire.com/basketball/player/taurean-prince-3858",
+  "equipo": "DAL",
+  "url": "https://www.rotowire.com/basketball/player/kyrie-irving-3186",
   "estado": "No aparece en el parte",
-  "titular": "To be re-evaluated in four weeks",
-  "fecha": "November 24, 2026",
-  "noticia": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
+  "titular": "Still considered day-to-day",
+  "fecha": "December 28, 2026",
+  "noticia": "Head coach Dusty May said Monday that Irving (knee) is moving well and can be considered day-to-day, Ron Harrod Jr. of DLLS Sports reports."
+ },
+ {
+  "jugador": "Myles Turner",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "MIL",
+  "url": "https://www.rotowire.com/basketball/player/myles-turner-3725",
+  "estado": "No aparece en el parte",
+  "titular": "Ruled out for Monday",
+  "fecha": "November 29, 2026",
+  "noticia": "Turner (knee) won't play in Monday's game against the Spurs."
  },
  {
   "jugador": "De'Anthony Melton",
@@ -67,21 +67,9 @@
   "equipo": "GSW",
   "url": "https://www.rotowire.com/basketball/player/deanthony-melton-4368",
   "estado": "No aparece en el parte",
-  "titular": "Remains out for Sunday",
-  "fecha": "December 26, 2026",
-  "noticia": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves."
- },
- {
-  "jugador": "Jalen Johnson",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "ATL",
-  "url": "https://www.rotowire.com/basketball/player/jalen-johnson-5329",
-  "estado": "No aparece en el parte",
-  "titular": "Remains sidelined for Tuesday",
-  "fecha": "December 28, 2026",
-  "noticia": "Johnson (ankle) has been ruled out for Tuesday's game against the Bulls."
+  "titular": "Still out for Monday",
+  "fecha": "December 27, 2026",
+  "noticia": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports."
  },
  {
   "jugador": "Darius Garland",
@@ -91,21 +79,9 @@
   "equipo": "LAC",
   "url": "https://www.rotowire.com/basketball/player/darius-garland-4749",
   "estado": "No aparece en el parte",
-  "titular": "Out Sunday",
-  "fecha": "December 27, 2026",
-  "noticia": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia."
- },
- {
-  "jugador": "Victor Wembanyama",
-  "donde": [
-   "Mercado"
-  ],
-  "equipo": "SAS",
-  "url": "https://www.rotowire.com/basketball/player/victor-wembanyama-5809",
-  "estado": "No aparece en el parte",
-  "titular": "Ruled out Sunday",
-  "fecha": "December 27, 2026",
-  "noticia": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports."
+  "titular": "Downgraded to doubtful",
+  "fecha": "December 29, 2026",
+  "noticia": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report."
  },
  {
   "jugador": "Quinten Post",
@@ -132,16 +108,16 @@
   "noticia": "Sorber (knee) has been ruled out for Friday's game against the Clippers."
  },
  {
-  "jugador": "Isaiah Jackson",
+  "jugador": "Anthony Davis",
   "donde": [
    "Antony Jordan"
   ],
-  "equipo": "LAC",
-  "url": "https://www.rotowire.com/basketball/player/isaiah-jackson-5403",
+  "equipo": "GSW",
+  "url": "https://www.rotowire.com/basketball/player/anthony-davis-3297",
   "estado": "No aparece en el parte",
-  "titular": "Ruled out Sunday",
-  "fecha": "December 27, 2026",
-  "noticia": "Jackson (illness) has been ruled out for Sunday's game against Philadelphia."
+  "titular": "Headed to Golden State",
+  "fecha": "December 29, 2026",
+  "noticia": "The Wizards are trading Davis to the Warriors on Tuesday in exchange for Draymond Green, Kristaps Porzingis (illness/personal), Moses Moody (knee) and an unprotected 2032 first-round pick, Shams Charania of ESPN reports."
  },
  {
   "jugador": "Coby White",
@@ -151,21 +127,9 @@
   "equipo": "CHA",
   "url": "https://www.rotowire.com/basketball/player/coby-white-4801",
   "estado": "No aparece en el parte",
-  "titular": "Won't play Sunday",
-  "fecha": "December 26, 2026",
-  "noticia": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
- },
- {
-  "jugador": "Corey Kispert",
-  "donde": [
-   "latengocomowemby"
-  ],
-  "equipo": "ATL",
-  "url": "https://www.rotowire.com/basketball/player/corey-kispert-5387",
-  "estado": "No aparece en el parte",
-  "titular": "Out Sunday",
-  "fecha": "December 27, 2026",
-  "noticia": "Kispert (personal) has been ruled out for Sunday's game against the Spurs."
+  "titular": "Ruled out for Tuesday",
+  "fecha": "December 28, 2026",
+  "noticia": "White (groin) won't play Tuesday against the Magic."
  },
  {
   "jugador": "Scottie Barnes",
@@ -180,18 +144,6 @@
   "noticia": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports."
  },
  {
-  "jugador": "Naz Reid",
-  "donde": [
-   "latengocomowemby"
-  ],
-  "equipo": "CHA",
-  "url": "https://www.rotowire.com/basketball/player/naz-reid-4806",
-  "estado": "No aparece en el parte",
-  "titular": "Won't play Sunday",
-  "fecha": "December 27, 2026",
-  "noticia": "Reid (knee) has been ruled out for Sunday's game against the Heat."
- },
- {
   "jugador": "Terrence Shannon Jr.",
   "donde": [
    "latengocomowemby"
@@ -199,16 +151,40 @@
   "error": "no encontrado en RotoWire"
  },
  {
-  "jugador": "Jonathan Kuminga",
+  "jugador": "Taurean Prince",
   "donde": [
    "Dolla"
   ],
-  "equipo": "MIN",
-  "url": "https://www.rotowire.com/basketball/player/jonathan-kuminga-5287",
+  "equipo": "DET",
+  "url": "https://www.rotowire.com/basketball/player/taurean-prince-3858",
   "estado": "No aparece en el parte",
-  "titular": "Out Monday",
+  "titular": "To be re-evaluated in four weeks",
+  "fecha": "November 24, 2026",
+  "noticia": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
+ },
+ {
+  "jugador": "Jalen Johnson",
+  "donde": [
+   "Dolla"
+  ],
+  "equipo": "ATL",
+  "url": "https://www.rotowire.com/basketball/player/jalen-johnson-5329",
+  "estado": "No aparece en el parte",
+  "titular": "Remains sidelined for Tuesday",
   "fecha": "December 28, 2026",
-  "noticia": "Kuminga (shoulder) has been ruled out for Monday's game at Denver."
+  "noticia": "Johnson (ankle) has been ruled out for Tuesday's game against the Bulls."
+ },
+ {
+  "jugador": "Immanuel Quickley",
+  "donde": [
+   "Dolla"
+  ],
+  "equipo": "TOR",
+  "url": "https://www.rotowire.com/basketball/player/immanuel-quickley-5201",
+  "estado": "No aparece en el parte",
+  "titular": "Delivers double-double",
+  "fecha": "December 29, 2026",
+  "noticia": "Quickley finished with 23 points (8-15 FG, 3-8 3Pt, 4-8 FT), four rebounds, 10 assists and two steals over 30 minutes during Monday's 108-95 win over the Pelicans."
  },
  {
   "jugador": "Keegan Murray",
@@ -230,9 +206,9 @@
   "equipo": "MEM",
   "url": "https://www.rotowire.com/basketball/player/kris-murray-5943",
   "estado": "No aparece en el parte",
-  "titular": "Out Sunday",
-  "fecha": "December 27, 2026",
-  "noticia": "Murray (back) is out for Sunday's game against the Lakers."
+  "titular": "Questionable for Tuesday",
+  "fecha": "December 28, 2026",
+  "noticia": "Murray (back) is questionable for Tuesday's game versus the Spurs."
  },
  {
   "jugador": "Nah'Shon Hyland",
@@ -266,42 +242,6 @@
   "noticia": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports."
  },
  {
-  "jugador": "Jaylen Clark",
-  "donde": [
-   "PENISLOVER"
-  ],
-  "equipo": "MIN",
-  "url": "https://www.rotowire.com/basketball/player/jaylen-clark-5972",
-  "estado": "No aparece en el parte",
-  "titular": "Won't play Sunday",
-  "fecha": "December 26, 2026",
-  "noticia": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors."
- },
- {
-  "jugador": "Ariel Hukporti",
-  "donde": [
-   "PENISLOVER"
-  ],
-  "equipo": "PHI",
-  "url": "https://www.rotowire.com/basketball/player/ariel-hukporti-5778",
-  "estado": "No aparece en el parte",
-  "titular": "Fails to return Monday",
-  "fecha": "October 5, 2026",
-  "noticia": "Hukporti didn't return to Monday's preseason game against the Knicks due to an Achilles injury and will undergo an MRI on Tuesday, Adam Aaronson of PhillyVoice.com reports. He didn't score (0-1 FG, 0-1 3Pt) and recorded one assist in five minutes before exiting."
- },
- {
-  "jugador": "Jase Richardson",
-  "donde": [
-   "PENISLOVER"
-  ],
-  "equipo": "ORL",
-  "url": "https://www.rotowire.com/basketball/player/jase-richardson-6545",
-  "estado": "No aparece en el parte",
-  "titular": "Out Sunday",
-  "fecha": "December 27, 2026",
-  "noticia": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks."
- },
- {
   "jugador": "Bradley Beal",
   "donde": [
    "Impredictables"
@@ -312,30 +252,6 @@
   "titular": "Sits out 5-on-5 work",
   "fecha": "October 7, 2026",
   "noticia": "Beal (knee) isn't participating in five-on-five work but is doing individual player development work, Tomer Azarly of ClutchPoints.com reports. Azarly adds that the Clippers said Wednesday that Beal is continuing to have inflammation managed."
- },
- {
-  "jugador": "CJ McCollum",
-  "donde": [
-   "Impredictables"
-  ],
-  "equipo": "ATL",
-  "url": "https://www.rotowire.com/basketball/player/cj-mccollum-3437",
-  "estado": "No aparece en el parte",
-  "titular": "Returns from G League assignment",
-  "fecha": "December 28, 2026",
-  "noticia": "Atlanta recalled McCollum (calf) from the G League's College Park Skyhawks on Sunday."
- },
- {
-  "jugador": "Joel Embiid",
-  "donde": [
-   "Impredictables"
-  ],
-  "equipo": "PHI",
-  "url": "https://www.rotowire.com/basketball/player/joel-embiid-3572",
-  "estado": "No aparece en el parte",
-  "titular": "Posts double-double in return",
-  "fecha": "December 28, 2026",
-  "noticia": "Embiid accumulated 16 points (5-14 FG, 1-4 3Pt, 5-6 FT), 10 rebounds and four assists over 31 minutes during Sunday's 119-117 victory over the Clippers."
  },
  {
   "jugador": "Jaime Jaquez Jr.",
