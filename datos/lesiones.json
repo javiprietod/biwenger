@@ -31,9 +31,9 @@
   "equipo": "DEN",
   "url": "https://www.rotowire.com/basketball/player/rui-hachimura-4778",
   "estado": "No aparece en el parte",
-  "titular": "Won't play Monday",
-  "fecha": "December 28, 2026",
-  "noticia": "Hachimura (illness) is out for Monday's matchup with Minnesota."
+  "titular": "Won't play Thursday",
+  "fecha": "December 30, 2026",
+  "noticia": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com."
  },
  {
   "jugador": "Tyler Nickel",
@@ -48,40 +48,76 @@
   "noticia": "Nickel contributed 24 points (9-16 FG, 6-11 3Pt, 0-1 FT) and five rebounds across 37 minutes in Friday's 130-107 G League loss to the College Park Skyhawks"
  },
  {
-  "jugador": "Josh Green",
+  "jugador": "Draymond Green",
   "donde": [
    "Mercado"
   ],
-  "equipo": "UTA",
-  "url": "https://www.rotowire.com/basketball/player/josh-green-5192",
-  "estado": "No aparece en el parte",
-  "titular": "Back at practice",
-  "fecha": "December 26, 2026",
-  "noticia": "Green (ankle) was cleared to return to practice Saturday."
- },
- {
-  "jugador": "Anthony Davis",
-  "donde": [
-   "Antony Jordan"
-  ],
-  "equipo": "GSW",
-  "url": "https://www.rotowire.com/basketball/player/anthony-davis-3297",
-  "estado": "No aparece en el parte",
-  "titular": "Headed to Golden State",
-  "fecha": "December 29, 2026",
-  "noticia": "The Wizards are trading Davis to the Warriors on Tuesday in exchange for Draymond Green, Kristaps Porzingis (illness/personal), Moses Moody (knee) and an unprotected 2032 first-round pick, Shams Charania of ESPN reports."
- },
- {
-  "jugador": "Alex Sarr",
-  "donde": [
-   "Antony Jordan"
-  ],
   "equipo": "WAS",
-  "url": "https://www.rotowire.com/basketball/player/alex-sarr-6240",
+  "url": "https://www.rotowire.com/basketball/player/draymond-green-3299",
   "estado": "No aparece en el parte",
-  "titular": "Scores team-high 24 points in loss",
-  "fecha": "December 30, 2026",
-  "noticia": "Sarr provided 24 points (10-13 FG, 2-3 3Pt, 2-2 FT), four rebounds, one assist and two blocks across 32 minutes during Wednesday's 113-100 loss to Toronto."
+  "titular": "Traded to Washington",
+  "fecha": "December 29, 2026",
+  "noticia": "The Warriors traded Green, Moses Moody (knee), Kristaps Porzingis (illness/personal) and a 2032 unprotected first-round pick to the Wizards on Tuesday in exchange for Anthony Davis, per Shams Charania of ESPN."
+ },
+ {
+  "jugador": "De'Aaron Fox",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "SAS",
+  "url": "https://www.rotowire.com/basketball/player/deaaron-fox-4116",
+  "estado": "No aparece en el parte",
+  "titular": "Ruled out for Sunday",
+  "fecha": "December 12, 2026",
+  "noticia": "Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports."
+ },
+ {
+  "jugador": "Franz Wagner",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "ORL",
+  "url": "https://www.rotowire.com/basketball/player/franz-wagner-5370",
+  "estado": "No aparece en el parte",
+  "titular": "Progressing well in recovery",
+  "fecha": "December 23, 2026",
+  "noticia": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court sometime next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports."
+ },
+ {
+  "jugador": "Goga Bitadze",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "ORL",
+  "url": "https://www.rotowire.com/basketball/player/goga-bitadze-4914",
+  "estado": "No aparece en el parte",
+  "titular": "Leaves game with shoulder strain",
+  "fecha": "December 19, 2026",
+  "noticia": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes."
+ },
+ {
+  "jugador": "Ty Jerome",
+  "donde": [
+   "Mercado"
+  ],
+  "equipo": "MEM",
+  "url": "https://www.rotowire.com/basketball/player/ty-jerome-4774",
+  "estado": "No aparece en el parte",
+  "titular": "Ruled out Tuesday",
+  "fecha": "December 8, 2026",
+  "noticia": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs."
+ },
+ {
+  "jugador": "Paul Reed",
+  "donde": [
+   "Antony Jordan"
+  ],
+  "equipo": "DET",
+  "url": "https://www.rotowire.com/basketball/player/paul-reed-5124",
+  "estado": "No aparece en el parte",
+  "titular": "Questionable to return Friday",
+  "fecha": "January 1, 2027",
+  "noticia": "Reed is being evaluated for a head injury and is considered questionable to return to Friday's game against the Magic, per Hunter Patterson of The Athletic."
  },
  {
   "jugador": "Zion Williamson",
@@ -91,21 +127,9 @@
   "equipo": "NOP",
   "url": "https://www.rotowire.com/basketball/player/zion-williamson-4777",
   "estado": "No aparece en el parte",
-  "titular": "Posts 17 points in defeat",
-  "fecha": "December 30, 2026",
-  "noticia": "Williamson chipped in 17 points (5-15 FG, 7-13 FT), five rebounds and two steals across 32 minutes during Wednesday's 115-97 loss to the Pistons."
- },
- {
-  "jugador": "Coby White",
-  "donde": [
-   "Celtics"
-  ],
-  "equipo": "CHA",
-  "url": "https://www.rotowire.com/basketball/player/coby-white-4801",
-  "estado": "No aparece en el parte",
-  "titular": "Ruled out for Tuesday",
-  "fecha": "December 28, 2026",
-  "noticia": "White (groin) won't play Tuesday against the Magic."
+  "titular": "Ruled out Thursday",
+  "fecha": "December 31, 2026",
+  "noticia": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
  },
  {
   "jugador": "Daniel Gafford",
@@ -115,9 +139,21 @@
   "equipo": "DAL",
   "url": "https://www.rotowire.com/basketball/player/daniel-gafford-4824",
   "estado": "No aparece en el parte",
-  "titular": "Unproductive in win Tuesday",
-  "fecha": "December 29, 2026",
-  "noticia": "Gafford posted four points (1-5 FG, 0-1 3Pt, 2-4 FT), four rebounds, two assists and two blocks across 32 minutes during Tuesday's 115-99 victory over the Heat."
+  "titular": "Listed as doubtful for Friday",
+  "fecha": "December 31, 2026",
+  "noticia": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets."
+ },
+ {
+  "jugador": "Julian Champagnie",
+  "donde": [
+   "Celtics"
+  ],
+  "equipo": "SAS",
+  "url": "https://www.rotowire.com/basketball/player/julian-champagnie-5728",
+  "estado": "No aparece en el parte",
+  "titular": "Drains three triples in victory",
+  "fecha": "January 1, 2027",
+  "noticia": "Champagnie ended Thursday's 115-93 win over the Hornets with 11 points (4-8 FG, 3-7 3Pt), two rebounds and two assists over 36 minutes."
  },
  {
   "jugador": "Walker Kessler",
@@ -127,9 +163,9 @@
   "equipo": "LAL",
   "url": "https://www.rotowire.com/basketball/player/walker-kessler-5644",
   "estado": "No aparece en el parte",
-  "titular": "Late addition to injury report",
+  "titular": "Won't play Thursday",
   "fecha": "December 31, 2026",
-  "noticia": "Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports."
+  "noticia": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports."
  },
  {
   "jugador": "Caleb Martin",
@@ -139,9 +175,9 @@
   "equipo": "DAL",
   "url": "https://www.rotowire.com/basketball/player/caleb-martin-4931",
   "estado": "No aparece en el parte",
-  "titular": "Scores season-high 16 points",
-  "fecha": "December 23, 2026",
-  "noticia": "Martin logged 16 points (6-14 FG, 4-8 3Pt), one rebound, four assists, one block and one steal across 26 minutes during Tuesday's 128-118 win over the Warriors."
+  "titular": "Listed as doubtful for Friday",
+  "fecha": "December 31, 2026",
+  "noticia": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets."
  },
  {
   "jugador": "Jock Landale",
@@ -151,9 +187,21 @@
   "equipo": "ATL",
   "url": "https://www.rotowire.com/basketball/player/jock-landale-4562",
   "estado": "No aparece en el parte",
-  "titular": "Perfect from field in blowout win",
-  "fecha": "December 24, 2026",
-  "noticia": "Landale ended Wednesday's 129-102 victory over the Pistons with 11 points (5-5 FG, 1-2 FT), six rebounds and two assists over 21 minutes."
+  "titular": "Won't play Thursday",
+  "fecha": "December 31, 2026",
+  "noticia": "Landale (knee) has been ruled out for Thursday's game against the Bucks."
+ },
+ {
+  "jugador": "Stephon Castle",
+  "donde": [
+   "Galo State Warriors"
+  ],
+  "equipo": "SAS",
+  "url": "https://www.rotowire.com/basketball/player/stephon-castle-6250",
+  "estado": "No aparece en el parte",
+  "titular": "Explodes for 28 points, 14 assists",
+  "fecha": "January 1, 2027",
+  "noticia": "Castle racked up 28 points (7-16 FG, 4-10 3Pt, 10-12 FT), two rebounds, 14 assists and three steals over 34 minutes during Thursday's 115-93 victory over the Hornets."
  },
  {
   "jugador": "Cooper Flagg",
@@ -163,9 +211,9 @@
   "equipo": "DAL",
   "url": "https://www.rotowire.com/basketball/player/cooper-flagg-6548",
   "estado": "No aparece en el parte",
-  "titular": "Expected to miss time",
+  "titular": "Doubtful for Friday",
   "fecha": "December 31, 2026",
-  "noticia": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein."
+  "noticia": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets."
  },
  {
   "jugador": "Scottie Barnes",
@@ -211,18 +259,6 @@
   "noticia": "Johnson (ankle) has been ruled out for Tuesday's game against the Bulls."
  },
  {
-  "jugador": "Immanuel Quickley",
-  "donde": [
-   "Dolla"
-  ],
-  "equipo": "TOR",
-  "url": "https://www.rotowire.com/basketball/player/immanuel-quickley-5201",
-  "estado": "No aparece en el parte",
-  "titular": "Won't play Wednesday",
-  "fecha": "December 30, 2026",
-  "noticia": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports."
- },
- {
   "jugador": "Kris Murray",
   "donde": [
    "Dolla"
@@ -266,6 +302,18 @@
   "noticia": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports."
  },
  {
+  "jugador": "Jarrett Allen",
+  "donde": [
+   "PENISLOVER"
+  ],
+  "equipo": "CLE",
+  "url": "https://www.rotowire.com/basketball/player/jarrett-allen-4122",
+  "estado": "No aparece en el parte",
+  "titular": "Efficient in win over Clippers",
+  "fecha": "January 1, 2027",
+  "noticia": "Allen logged 17 points (7-12 FG, 3-4 FT), seven rebounds and one block over 30 minutes during Thursday's 135-123 victory over the Clippers."
+ },
+ {
   "jugador": "Jaxson Hayes",
   "donde": [
    "PENISLOVER"
@@ -276,6 +324,37 @@
   "titular": "Won't suit up Wednesday",
   "fecha": "December 30, 2026",
   "noticia": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks."
+ },
+ {
+  "jugador": "Pelle Larsson",
+  "donde": [
+   "PENISLOVER"
+  ],
+  "equipo": "MIA",
+  "url": "https://www.rotowire.com/basketball/player/pelle-larsson-6013",
+  "estado": "No aparece en el parte",
+  "titular": "Coming off bench Thursday",
+  "fecha": "December 31, 2026",
+  "noticia": "Larsson will come off the bench for Thursday's game against the Thunder."
+ },
+ {
+  "jugador": "Kris Dunn",
+  "donde": [
+   "Impredictables"
+  ],
+  "equipo": "DEN",
+  "url": "https://www.rotowire.com/basketball/player/kris-dunn-3854",
+  "estado": "No aparece en el parte",
+  "titular": "Jumping into starting lineup",
+  "fecha": "December 31, 2026",
+  "noticia": "Dunn is in the starting lineup for Thursday's game versus the Timberwolves."
+ },
+ {
+  "jugador": "Derrick Jones Jr.",
+  "donde": [
+   "Impredictables"
+  ],
+  "error": "no encontrado en RotoWire"
  },
  {
   "jugador": "Bradley Beal",
@@ -290,6 +369,18 @@
   "noticia": "Beal (knee) isn't participating in five-on-five work but is doing individual player development work, Tomer Azarly of ClutchPoints.com reports. Azarly adds that the Clippers said Wednesday that Beal is continuing to have inflammation managed."
  },
  {
+  "jugador": "Ja Morant",
+  "donde": [
+   "Impredictables"
+  ],
+  "equipo": "POR",
+  "url": "https://www.rotowire.com/basketball/player/ja-morant-4761",
+  "estado": "No aparece en el parte",
+  "titular": "Limited to 11 points Tuesday",
+  "fecha": "December 30, 2026",
+  "noticia": "Morant notched 11 points (5-7 FG, 1-2 3Pt, 0-1 FT), one rebound and seven assists across 31 minutes during Tuesday's 132-118 victory over Brooklyn."
+ },
+ {
   "jugador": "De'Andre Hunter",
   "donde": [
    "Impredictables"
@@ -297,9 +388,9 @@
   "equipo": "SAC",
   "url": "https://www.rotowire.com/basketball/player/deandre-hunter-4776",
   "estado": "No aparece en el parte",
-  "titular": "Questionable for Thursday",
-  "fecha": "December 30, 2026",
-  "noticia": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness."
+  "titular": "Ruled out Thursday",
+  "fecha": "December 31, 2026",
+  "noticia": "Hunter (right hip soreness) is out for Thursday's game against the Nets."
  },
  {
   "jugador": "Jaime Jaquez Jr.",
